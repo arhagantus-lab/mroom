@@ -391,6 +391,17 @@ textarea.input{min-height:120px;resize:vertical}
 .thumb img{width:100%;height:100%;object-fit:contain}
 .thumb:hover{border-color:var(--brass-l)}
 .thumb.is-active{border-color:var(--brass);box-shadow:0 0 0 3px rgba(176,121,58,.14)}
+
+/* ---------- подробное описание товара ---------- */
+.pdesc{max-width:880px}
+.pdesc__title{font-family:var(--serif);font-size:clamp(22px,2.4vw,30px);line-height:1.25;margin:0 0 22px;color:var(--ink)}
+.pdesc__p{margin:0 0 16px;color:var(--ink-2);font-size:16.5px;line-height:1.75}
+.pdesc__sub{font-family:var(--serif);font-size:19px;margin:36px 0 16px;color:var(--ink)}
+.pdesc__list{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.pdesc__list li{position:relative;padding-left:26px;color:var(--ink-2);line-height:1.65;font-size:15.5px}
+.pdesc__list li::before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--brass)}
+.pdesc__list b{color:var(--ink);font-weight:600}
+.pdesc__list--chars li{font-size:15px}
 .pdp__info h1{font-size:clamp(28px,3vw,40px);margin:14px 0 12px}
 .pdp__art{font-size:13.5px;color:var(--soft)}
 .pdp__brief{font-size:16.5px;color:var(--muted);margin:16px 0 0}
