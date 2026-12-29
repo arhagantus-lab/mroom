@@ -186,6 +186,27 @@ ul{margin:0;padding:0;list-style:none}
   padding:7px 13px;border-radius:999px;backdrop-filter:blur(4px);
 }
 
+/* ---------- галерея коллекции ---------- */
+.coll-gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;grid-auto-flow:dense}
+.coll-gallery figure{
+  margin:0;position:relative;border-radius:18px;overflow:hidden;background:var(--cream);
+  box-shadow:var(--shadow);
+}
+.coll-gallery img{
+  display:block;width:100%;aspect-ratio:2/1;object-fit:cover;
+  transition:transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.coll-gallery figure:hover img{transform:scale(1.045)}
+.coll-gallery__wide{grid-column:1/-1}
+.coll-gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:30px 22px 16px;
+  color:#F4EDE0;font-size:13px;font-weight:600;letter-spacing:.04em;
+  background:linear-gradient(180deg,transparent,rgba(16,12,8,.74));
+}
+@media (max-width:760px){
+  .coll-gallery{grid-template-columns:1fr;gap:12px}
+}
+
 /* ---------- карточки товара ---------- */
 .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:24px}
 .p-card{
