@@ -7,7 +7,8 @@
 
   var PR = window.MROOM_PRODUCTS || {};
   var CART_KEY = 'mroom-cart-v1';
-  var SHIPPING = { pickup: 0, moscow: 1500, mo: 2800, russia: 4500, assembly: 3900 };
+  var SHIPPING = { pickup: 0, spb: 1500, lo: 2800, russia: 4500, assemblyRate: 0.05 };
+  var asmCost = function (sum) { return Math.round(sum * SHIPPING.assemblyRate); };
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -146,19 +147,19 @@
         '<input class="input" id="co-email" type="email" placeholder="name@mail.ru"></div>' +
       '<div class="field"><label for="co-ship">Доставка</label>' +
         '<select class="input" id="co-ship">' +
-          '<option value="moscow">Москва в пределах МКАД — 1 500 ₽</option>' +
-          '<option value="mo">Московская область — 2 800 ₽</option>' +
+          '<option value="spb">Санкт-Петербург в пределах КАД — 1 500 ₽</option>' +
+          '<option value="lo">Ленинградская область — 2 800 ₽</option>' +
           '<option value="russia">Россия, транспортной компанией — 4 500 ₽</option>' +
           '<option value="pickup">Заберу из шоурума сам — 0 ₽</option>' +
         '</select></div>' +
-      '<label class="check"><input type="checkbox" id="co-assembly" checked> <span>Сборка и установка — 3 900 ₽ (бесплатно при заказе от 150 000 ₽)</span></label>' +
+      '<label class="check"><input type="checkbox" id="co-assembly" checked> <span>Сборка и установка — ' + (SHIPPING.assemblyRate * 100) + '% от стоимости мебели</span></label>' +
       '<div class="field"><label for="co-comment">Комментарий</label>' +
         '<textarea class="input" id="co-comment" style="min-height:84px" placeholder="Этаж, лифт, удобное время, пожелания"></textarea></div>' +
       '<div class="cart__sum" style="border-top:1px dashed #E6DCCB;padding-top:12px;margin-top:4px">' +
         '<span>Мебель</span><span>' + money(t.sum) + '</span></div>' +
       '<div class="cart__sum"><span>Доставка</span><span id="co-ship-sum">1 500 ₽</span></div>' +
-      '<div class="cart__sum"><span>Сборка</span><span id="co-assembly-sum">3 900 ₽</span></div>' +
-      '<div class="cart__sum cart__sum--total"><span>Итого</span><span id="co-total">' + money(t.sum + 1500 + 3900) + '</span></div>' +
+      '<div class="cart__sum"><span>Сборка</span><span id="co-assembly-sum">' + money(asmCost(t.sum)) + '</span></div>' +
+      '<div class="cart__sum cart__sum--total"><span>Итого</span><span id="co-total">' + money(t.sum + 1500 + asmCost(t.sum)) + '</span></div>' +
       '<button class="btn btn--brass btn--wide" type="button" id="coSubmit">Подтвердить заказ</button>' +
       '<button class="btn btn--ghost btn--wide" type="button" id="coBack">← Вернуться в корзину</button>' +
       '<p class="cart__note">Заказ не оплачивается на сайте: менеджер перезвонит, уточнит детали и пришлёт счёт.</p>' +
@@ -171,9 +172,9 @@
     var asm = $('#co-assembly');
     if (!ship || !asm) return;
     var shipSum = SHIPPING[ship.value] || 0;
-    var asmSum = asm.checked ? (t.sum >= 150000 ? 0 : SHIPPING.assembly) : 0;
+    var asmSum = asm.checked ? asmCost(t.sum) : 0;
     $('#co-ship-sum').textContent = shipSum ? money(shipSum) : 'бесплатно';
-    $('#co-assembly-sum').textContent = asmSum ? money(asmSum) : 'бесплатно';
+    $('#co-assembly-sum').textContent = asm.checked ? money(asmSum) : 'не нужна';
     $('#co-total').textContent = money(t.sum + shipSum + asmSum);
   }
 
@@ -197,7 +198,7 @@
     var shipLabel = ship.options[ship.selectedIndex].textContent.split(' — ')[0];
     var withAsm = asm.checked;
     var shipSum = SHIPPING[ship.value] || 0;
-    var asmSum = withAsm ? (t.sum >= 150000 ? 0 : SHIPPING.assembly) : 0;
+    var asmSum = withAsm ? asmCost(t.sum) : 0;
     var id = 'МР-' + String(Date.now()).slice(-6);
     var lines = t.cart.map(function (l) {
       var p = PR[l.id];
@@ -206,7 +207,7 @@
 
     var summary = 'Заказ ' + id + '\n' + lines + '\n\nМебель: ' + money(t.sum) +
       '\nДоставка: ' + shipLabel + ' — ' + (shipSum ? money(shipSum) : 'бесплатно') +
-      '\nСборка: ' + (withAsm ? (asmSum ? money(asmSum) : 'бесплатно') : 'не нужна') +
+      '\nСборка: ' + (withAsm ? money(asmSum) : 'не нужна') +
       '\nИтого: ' + money(t.sum + shipSum + asmSum) +
       '\n\nПокупатель: ' + name.value.trim() + ', тел. ' + phone.value.trim() +
       ($('#co-email').value.trim() ? ', ' + $('#co-email').value.trim() : '') +
