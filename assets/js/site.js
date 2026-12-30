@@ -462,6 +462,33 @@
     });
   }
 
+  /* ------------------------------------------------- бегущая витрина */
+  function initMarquee() {
+    $$('[data-marquee]').forEach(function (m) {
+      var track = $('[data-marquee-track]', m);
+      if (!track) return;
+      var groups = $$('.marquee__group', track);
+      if (!groups.length) return;
+      var first = groups[0];
+      var cards = $$('.p-card', first);
+      if (cards.length < 2) return;
+      /* перемешиваем — при каждом заходе порядок свой */
+      for (var i = cards.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = cards[i]; cards[i] = cards[j]; cards[j] = t;
+      }
+      cards.forEach(function (c) { first.appendChild(c); });
+      /* вторая копия — зеркало первой, чтобы петля была бесшовной */
+      if (groups[1]) groups[1].innerHTML = first.innerHTML;
+      /* на тач-устройствах останавливаем строку, пока палец на экране */
+      var hold = function () { m.classList.add('is-paused'); };
+      var release = function () { m.classList.remove('is-paused'); };
+      m.addEventListener('touchstart', hold, { passive: true });
+      m.addEventListener('touchend', release, { passive: true });
+      m.addEventListener('touchcancel', release, { passive: true });
+    });
+  }
+
   /* ---------------------------------------------------------------- появление */
   function initReveal() {
     var items = $$('.reveal');
@@ -514,6 +541,7 @@
     renderCart();
     initCatalog();
     initForms();
+    initMarquee();
     initReveal();
     initImageFallback();
   }

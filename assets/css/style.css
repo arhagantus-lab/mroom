@@ -279,6 +279,31 @@ ul{margin:0;padding:0;list-style:none}
 .price s{font-size:13px;color:var(--soft)}
 .price span{font-size:12px;color:var(--soft)}
 
+/* ---------- бегущая витрина (главная) ---------- */
+.marquee{position:relative;--mq-gap:24px;overflow:hidden;padding:12px 0 20px}
+.marquee::before,.marquee::after{
+  content:"";position:absolute;top:0;bottom:0;width:90px;z-index:3;pointer-events:none;
+}
+.marquee::before{left:0;background:linear-gradient(90deg,var(--cream) 0%,rgba(243,235,222,0) 100%)}
+.marquee::after{right:0;background:linear-gradient(270deg,#F7F0E5 0%,rgba(247,240,229,0) 100%)}
+.marquee__track{display:flex;width:max-content;animation:mq-scroll 95s linear infinite;will-change:transform}
+.marquee__group{display:flex;gap:var(--mq-gap);padding-right:var(--mq-gap)}
+.marquee__group .p-card{width:306px;flex:0 0 auto}
+.marquee:hover .marquee__track,
+.marquee.is-paused .marquee__track{animation-play-state:paused}
+@keyframes mq-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:760px){
+  .marquee{--mq-gap:14px}
+  .marquee::before,.marquee::after{width:44px}
+  .marquee__group .p-card{width:250px}
+  .marquee__track{animation-duration:70s}
+}
+@media (prefers-reduced-motion:reduce){
+  .marquee__track{animation:none}
+  .marquee{overflow-x:auto;scrollbar-width:none}
+  .marquee::-webkit-scrollbar{display:none}
+}
+
 /* ---------- преимущества ---------- */
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
 .feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
