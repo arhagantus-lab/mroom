@@ -42,31 +42,41 @@
     store(CART_KEY, JSON.stringify(cart));
     renderCart();
   }
-  function addToCart(id, qty) {
+  function addToCart(id, qty, opts) {
     if (!PR[id]) return;
+    opts = opts || {};
+    var finKey = opts.finishKey || '';
     var cart = readCart();
-    var line = cart.filter(function (l) { return l.id === id; })[0];
+    var line = cart.filter(function (l) { return l.id === id && (l.finishKey || '') === finKey; })[0];
     if (line) line.qty += qty || 1;
-    else cart.push({ id: id, qty: qty || 1 });
+    else cart.push({
+      id: id, qty: qty || 1,
+      price: opts.price || null,
+      finish: opts.finish || null,
+      finishKey: finKey
+    });
     writeCart(cart);
-    toast(PR[id].title + ' — в корзине');
+    toast(PR[id].title + (opts.finish ? ' (' + opts.finish + ')' : '') + ' — в корзине');
   }
-  function setQty(id, qty) {
+  function setQty(id, finKey, qty) {
     var cart = readCart();
-    cart.forEach(function (l) { if (l.id === id) l.qty = Math.max(1, Math.min(20, qty)); });
+    cart.forEach(function (l) {
+      if (l.id === id && (l.finishKey || '') === (finKey || '')) l.qty = Math.max(1, Math.min(20, qty));
+    });
     writeCart(cart);
   }
-  function removeLine(id) {
-    writeCart(readCart().filter(function (l) { return l.id !== id; }));
+  function removeLine(id, finKey) {
+    writeCart(readCart().filter(function (l) { return !(l.id === id && (l.finishKey || '') === (finKey || '')); }));
   }
   function cartTotals() {
     var cart = readCart();
     var count = 0, sum = 0, old = 0;
     cart.forEach(function (l) {
       var p = PR[l.id];
+      var unit = l.price || p.price;
       count += l.qty;
-      sum += p.price * l.qty;
-      old += (p.oldPrice || p.price) * l.qty;
+      sum += unit * l.qty;
+      old += (p.oldPrice || unit) * l.qty;
     });
     return { cart: cart, count: count, sum: sum, old: old, save: old - sum };
   }
@@ -79,23 +89,25 @@
 
   function lineMarkup(l) {
     var p = PR[l.id];
+    var unit = l.price || p.price;
+    var fk = l.finishKey || '';
     return '<div class="cart-line">' +
       '<a class="cart-line__img" href="' + p.url + '"><img src="' + p.image + '" alt="' + p.title + '" loading="lazy"></a>' +
       '<div>' +
         '<div class="cart-line__top">' +
           '<div>' +
             '<a class="cart-line__title" href="' + p.url + '">' + p.title + '</a>' +
-            '<div class="cart-line__coll">Коллекция ' + p.collection + ' · арт. ' + p.art + '</div>' +
+            '<div class="cart-line__coll">Коллекция ' + p.collection + ' · арт. ' + p.art + (l.finish ? ' · ' + l.finish : '') + '</div>' +
           '</div>' +
-          '<div class="cart-line__price">' + money(p.price * l.qty) + '</div>' +
+          '<div class="cart-line__price">' + money(unit * l.qty) + '</div>' +
         '</div>' +
         '<div class="cart-line__bottom">' +
           '<span class="qty">' +
-            '<button type="button" data-qty="-1" data-id="' + l.id + '" aria-label="Меньше">−</button>' +
+            '<button type="button" data-qty="-1" data-id="' + l.id + '" data-fk="' + fk + '" aria-label="Меньше">−</button>' +
             '<span>' + l.qty + '</span>' +
-            '<button type="button" data-qty="1" data-id="' + l.id + '" aria-label="Больше">+</button>' +
+            '<button type="button" data-qty="1" data-id="' + l.id + '" data-fk="' + fk + '" aria-label="Больше">+</button>' +
           '</span>' +
-          '<button class="cart-line__del" type="button" data-del="' + l.id + '">Удалить</button>' +
+          '<button class="cart-line__del" type="button" data-del="' + l.id + '" data-fk="' + fk + '">Удалить</button>' +
         '</div>' +
       '</div>' +
     '</div>';
@@ -202,7 +214,9 @@
     var id = 'МР-' + String(Date.now()).slice(-6);
     var lines = t.cart.map(function (l) {
       var p = PR[l.id];
-      return '• ' + p.title + ' (арт. ' + p.art + ', ' + p.color + ') × ' + l.qty + ' = ' + money(p.price * l.qty);
+      var unit = l.price || p.price;
+      var fin = l.finish || p.color;
+      return '• ' + p.title + ' (арт. ' + p.art + ', ' + fin + ') × ' + l.qty + ' = ' + money(unit * l.qty);
     }).join('\n');
 
     var summary = 'Заказ ' + id + '\n' + lines + '\n\nМебель: ' + money(t.sum) +
@@ -281,19 +295,24 @@
   document.addEventListener('click', function (e) {
     var add = e.target.closest('.add-to-cart');
     if (add) {
-      addToCart(add.getAttribute('data-id'), 1);
+      addToCart(add.getAttribute('data-id'), 1, {
+        price: Number(add.getAttribute('data-price')) || null,
+        finish: add.getAttribute('data-finish') || null,
+        finishKey: add.getAttribute('data-finish-key') || ''
+      });
       openCart();
       return;
     }
     var qty = e.target.closest('[data-qty]');
     if (qty) {
       var id = qty.getAttribute('data-id');
-      var cur = readCart().filter(function (l) { return l.id === id; })[0];
-      if (cur) setQty(id, cur.qty + Number(qty.getAttribute('data-qty')));
+      var fk = qty.getAttribute('data-fk') || '';
+      var cur = readCart().filter(function (l) { return l.id === id && (l.finishKey || '') === fk; })[0];
+      if (cur) setQty(id, fk, cur.qty + Number(qty.getAttribute('data-qty')));
       return;
     }
     var del = e.target.closest('[data-del]');
-    if (del) { removeLine(del.getAttribute('data-del')); toast('Товар убран из корзины'); return; }
+    if (del) { removeLine(del.getAttribute('data-del'), del.getAttribute('data-fk') || ''); toast('Товар убран из корзины'); return; }
 
     if (e.target.closest('#cartBtn')) { renderCart(); openCart(); return; }
     if (e.target.closest('#cartClose') || e.target.closest('#cartOverlay')) { closeCart(); return; }
@@ -306,6 +325,36 @@
     if (accBtn) {
       var item = accBtn.closest('.acc__item');
       item.classList.toggle('is-open');
+      return;
+    }
+
+    /* выбор отделки на странице товара */
+    var fin = e.target.closest('.finish');
+    if (fin) {
+      var box = fin.closest('.finishes');
+      $$('.finish', box).forEach(function (b) { b.classList.toggle('is-active', b === fin); });
+      var label = fin.getAttribute('data-finish') || '';
+      var wood = fin.getAttribute('data-wood') || '';
+      var price = Number(fin.getAttribute('data-price')) || 0;
+      var img = fin.getAttribute('data-img');
+      var main = $('#galMain');
+      if (main && img) { main.src = img; main.classList.remove('is-zoom'); }
+      $$('.thumb').forEach(function (t) { t.classList.remove('is-active'); });
+      var val = $('#prVal');
+      if (val && price) val.textContent = money(price);
+      ['#finLabel', '#finLabel2', '#pdpWood'].forEach(function (sel) {
+        var el = $(sel);
+        if (el && (label || wood)) el.textContent = sel === '#pdpWood' ? (wood || label) : label;
+      });
+      var wd = $('#finWood');
+      if (wd && wood) wd.textContent = wood;
+      var pricebox = fin.closest('.pricebox');
+      var btn = pricebox ? $('.add-to-cart', pricebox) : null;
+      if (btn) {
+        if (price) btn.setAttribute('data-price', String(price));
+        btn.setAttribute('data-finish', label);
+        btn.setAttribute('data-finish-key', fin.getAttribute('data-finish-key') || '');
+      }
       return;
     }
 

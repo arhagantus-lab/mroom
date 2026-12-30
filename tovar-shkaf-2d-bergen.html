@@ -8,7 +8,7 @@
 <meta name="description" content="Шкаф 2-дверный «Берген» (Берген), цвет Медовый. 1100 × 625 × 2275 мм. Высокий корпус, распашные фасады и полки — посуда, книги и одежда будут на своём месте. Хранение: гардеробная зона + антресоли + 2 нижние полки.">
 <meta name="theme-color" content="#171411">
 <link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/style.css?v=20261230a">
+<link rel="stylesheet" href="assets/css/style.css?v=20261230b">
 <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
 <link rel="apple-touch-icon" href="assets/img/logo-mark.png">
 <body>
@@ -93,20 +93,43 @@
     <div class="pdp__info">
       <span class="kicker">Коллекция Берген · Американский стиль</span>
       <h1>Шкаф 2-дверный «Берген»</h1>
-      <div class="pdp__art">Артикул 1400 · цвет Медовый · 1100 × 625 × 2275 мм</div>
+      <div class="pdp__art">Артикул 1400 · цвет <span id="pdpWood">медовый</span> · 1100 × 625 × 2275 мм</div>
       <p class="pdp__brief">Высокий корпус, распашные фасады и полки — посуда, книги и одежда будут на своём месте. Хранение: гардеробная зона + антресоли + 2 нижние полки.</p>
 
       <div class="pricebox">
         <div class="pricebox__row">
-          <span class="pricebox__val">162 003 ₽</span>
+          <span class="pricebox__val" id="prVal">162 003 ₽</span>
           
           
         </div>
+        
+      <div class="finishes" id="finishes">
+        <span class="finishes__label">Отделка · <b id="finLabel">Медовый</b></span>
+        <div class="finishes__list">
+          <button class="finish" type="button"
+            data-finish-key="beliy" data-finish="Белый" data-price="145169" data-img="assets/img/fin/shkaf-2d-bergen__beliy.jpg" data-wood="белый ясень">
+            <i class="finish__dot" style="background:#ece3d3"></i><span>Белый</span>
+          </button>
+          <button class="finish" type="button"
+            data-finish-key="latte" data-finish="Латте" data-price="145169" data-img="assets/img/fin/shkaf-2d-bergen__latte.jpg" data-wood="светлый «латте»">
+            <i class="finish__dot" style="background:#d8c39f"></i><span>Латте</span>
+          </button>
+          <button class="finish is-active" type="button"
+            data-finish-key="medoviy" data-finish="Медовый" data-price="162003" data-img="assets/img/fin/shkaf-2d-bergen__medoviy.jpg" data-wood="медовый">
+            <i class="finish__dot" style="background:#c8944a"></i><span>Медовый</span>
+          </button>
+          <button class="finish" type="button"
+            data-finish-key="temniy" data-finish="Тёмный" data-price="145169" data-img="assets/img/fin/shkaf-2d-bergen__temniy.jpg" data-wood="горький шоколад">
+            <i class="finish__dot" style="background:#4c3a2b"></i><span>Тёмный</span>
+          </button>
+        </div>
+        <div class="finishes__hint"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Выбрано: <b id="finLabel2">Медовый</b> — <span id="finWood">медовый</span>. Покажем образцы отделки в шоуруме.</span></div>
+      </div>
         <div class="pricebox__actions">
-          <button class="btn btn--brass add-to-cart" type="button" data-id="bergen-shkaf-2d"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Добавить в корзину</button>
+          <button class="btn btn--brass add-to-cart" type="button" data-id="bergen-shkaf-2d" data-price="162003" data-finish="Медовый" data-finish-key="medoviy"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Добавить в корзину</button>
           <a class="btn btn--ghost" href="contacts.html">Задать вопрос</a>
         </div>
-        <div class="pricebox__note"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg> Доставка по Санкт-Петербургу — 2 500 ₽, сборка — 5% от стоимости мебели.</div>
+        <div class="pricebox__note"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg> Доставка по Санкт-Петербургу — 2 500 ₽, сборка — 5% от стоимости мебели. Цена — как на фабрике, без наценки салона.</div>
       </div>
 
       <ul class="pdp__ticks">
@@ -241,6 +264,7 @@
       <span class="p-chip">Белый ясень</span>
       <span class="p-chip">980 × 480 × 1380 мм</span>
       <span class="p-chip">Арт. 625</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>3 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
@@ -251,7 +275,7 @@
     </div>
   </div>
 </article>
-      <article class="p-card reveal" data-collection="bergen" data-category="shkafy" data-price="132295">
+      <article class="p-card reveal" data-collection="bergen" data-category="shkafy" data-price="116439">
   <a class="p-card__media" href="tovar-vitrina-v-gostinuju-bergen.html">
     <img src="assets/img/cards/bergen/scene/vitrina-v-gostinuju.jpg" alt="Витрина в гостиную «Берген» в интерьере" loading="lazy">
     <span class="p-tag">Хит</span>
@@ -264,17 +288,18 @@
       <span class="p-chip">Горький шоколад</span>
       <span class="p-chip">1100 × 480 × 2100 мм</span>
       <span class="p-chip">Арт. 610</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>4 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
-        <b>132 295 ₽</b>
+        <b>116 439 ₽</b>
         <span>Цена фабрики</span>
       </div>
       <button class="btn btn--brass btn--sm add-to-cart" type="button" data-id="bergen-vitrina-v-gostinuju">В корзину</button>
     </div>
   </div>
 </article>
-      <article class="p-card reveal" data-collection="bergen" data-category="shkafy" data-price="113107">
+      <article class="p-card reveal" data-collection="bergen" data-category="shkafy" data-price="99117">
   <a class="p-card__media" href="tovar-vitrina-2d-uzkaya-bergen.html">
     <img src="assets/img/cards/bergen/scene/vitrina-2d-uzkaya.jpg" alt="Витрина двухдверная узкая «Берген» в интерьере" loading="lazy">
     
@@ -287,10 +312,11 @@
       <span class="p-chip">Горький шоколад</span>
       <span class="p-chip">780 × 480 × 2100 мм</span>
       <span class="p-chip">Арт. 620</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>4 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
-        <b>113 107 ₽</b>
+        <b>99 117 ₽</b>
         <span>Цена фабрики</span>
       </div>
       <button class="btn btn--brass btn--sm add-to-cart" type="button" data-id="bergen-vitrina-2d-uzkaya">В корзину</button>
@@ -367,7 +393,7 @@
   <div class="cart__foot" id="cartFoot" hidden></div>
 </aside>
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span id="toastText"></span></div>
-<script src="assets/js/products.js"></script>
-<script src="assets/js/site.js"></script>
+<script src="assets/js/products.js?v=20261230b"></script>
+<script src="assets/js/site.js?v=20261230b"></script>
 </body>
 </html>

@@ -8,7 +8,7 @@
 <meta name="description" content="Комод «Сильвия» (Сильвия), цвет Молочный дуб. 1400 × 500 × 890 мм. Четыре широких ящика на доводчиках, филёнчатые фасады и латунные ручки. Комод, который держит форму и закрывается без стука даже через годы.">
 <meta name="theme-color" content="#171411">
 <link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/style.css?v=20261230a">
+<link rel="stylesheet" href="assets/css/style.css?v=20261230b">
 <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
 <link rel="apple-touch-icon" href="assets/img/logo-mark.png">
 <body>
@@ -90,20 +90,21 @@
     <div class="pdp__info">
       <span class="kicker">Коллекция Сильвия · Неоклассика</span>
       <h1>Комод «Сильвия»</h1>
-      <div class="pdp__art">Артикул 774 · цвет Молочный дуб · 1400 × 500 × 890 мм</div>
+      <div class="pdp__art">Артикул 774 · цвет <span id="pdpWood">Молочный дуб</span> · 1400 × 500 × 890 мм</div>
       <p class="pdp__brief">Четыре широких ящика на доводчиках, филёнчатые фасады и латунные ручки. Комод, который держит форму и закрывается без стука даже через годы.</p>
 
       <div class="pricebox">
         <div class="pricebox__row">
-          <span class="pricebox__val">90 821 ₽</span>
+          <span class="pricebox__val" id="prVal">90 821 ₽</span>
           
           
         </div>
+        
         <div class="pricebox__actions">
-          <button class="btn btn--brass add-to-cart" type="button" data-id="sylvia-774"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Добавить в корзину</button>
+          <button class="btn btn--brass add-to-cart" type="button" data-id="sylvia-774" data-price="90821" data-finish="Молочный дуб" data-finish-key=""><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Добавить в корзину</button>
           <a class="btn btn--ghost" href="contacts.html">Задать вопрос</a>
         </div>
-        <div class="pricebox__note"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg> Доставка по Санкт-Петербургу — 2 500 ₽, сборка — 5% от стоимости мебели.</div>
+        <div class="pricebox__note"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg> Доставка по Санкт-Петербургу — 2 500 ₽, сборка — 5% от стоимости мебели. Цена — как на фабрике, без наценки салона.</div>
       </div>
 
       <ul class="pdp__ticks">
@@ -205,6 +206,7 @@
       <span class="p-chip">Медовый</span>
       <span class="p-chip">1100 × 525 × 1090 мм</span>
       <span class="p-chip">Арт. 1720</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>4 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
@@ -215,7 +217,7 @@
     </div>
   </div>
 </article>
-      <article class="p-card reveal" data-collection="bergen" data-category="komody" data-price="121944">
+      <article class="p-card reveal" data-collection="bergen" data-category="komody" data-price="112589">
   <a class="p-card__media" href="tovar-komod-gostinuju-bergen.html">
     <img src="assets/img/cards/bergen/scene/komod-gostinuju.jpg" alt="Комод большой в гостиную «Берген» в интерьере" loading="lazy">
     
@@ -228,10 +230,11 @@
       <span class="p-chip">Горький шоколад</span>
       <span class="p-chip">1660 × 480 × 855 мм</span>
       <span class="p-chip">Арт. 640</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>4 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
-        <b>121 944 ₽</b>
+        <b>112 589 ₽</b>
         <span>Цена фабрики</span>
       </div>
       <button class="btn btn--brass btn--sm add-to-cart" type="button" data-id="bergen-komod-gostinuju">В корзину</button>
@@ -251,6 +254,7 @@
       <span class="p-chip">Медовый</span>
       <span class="p-chip">605 × 525 × 1435 мм</span>
       <span class="p-chip">Арт. 1710</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>4 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
@@ -331,7 +335,7 @@
   <div class="cart__foot" id="cartFoot" hidden></div>
 </aside>
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span id="toastText"></span></div>
-<script src="assets/js/products.js"></script>
-<script src="assets/js/site.js"></script>
+<script src="assets/js/products.js?v=20261230b"></script>
+<script src="assets/js/site.js?v=20261230b"></script>
 </body>
 </html>

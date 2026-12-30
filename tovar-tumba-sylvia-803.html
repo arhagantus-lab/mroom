@@ -8,7 +8,7 @@
 <meta name="description" content="Тумба прикроватная «Сильвия» (Сильвия), цвет Молочный дуб. 480 × 400 × 560 мм. Тумба с ящиком на доводчике и открытой полкой для книги и чашки. Двадцать четыре сантиметра ширины — встанет рядом с любой кроватью.">
 <meta name="theme-color" content="#171411">
 <link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/style.css?v=20261230a">
+<link rel="stylesheet" href="assets/css/style.css?v=20261230b">
 <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
 <link rel="apple-touch-icon" href="assets/img/logo-mark.png">
 <body>
@@ -90,20 +90,21 @@
     <div class="pdp__info">
       <span class="kicker">Коллекция Сильвия · Неоклассика</span>
       <h1>Тумба прикроватная «Сильвия»</h1>
-      <div class="pdp__art">Артикул 803 · цвет Молочный дуб · 480 × 400 × 560 мм</div>
+      <div class="pdp__art">Артикул 803 · цвет <span id="pdpWood">Молочный дуб</span> · 480 × 400 × 560 мм</div>
       <p class="pdp__brief">Тумба с ящиком на доводчике и открытой полкой для книги и чашки. Двадцать четыре сантиметра ширины — встанет рядом с любой кроватью.</p>
 
       <div class="pricebox">
         <div class="pricebox__row">
-          <span class="pricebox__val">38 812 ₽</span>
+          <span class="pricebox__val" id="prVal">38 812 ₽</span>
           
           
         </div>
+        
         <div class="pricebox__actions">
-          <button class="btn btn--brass add-to-cart" type="button" data-id="sylvia-803"><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Добавить в корзину</button>
+          <button class="btn btn--brass add-to-cart" type="button" data-id="sylvia-803" data-price="38812" data-finish="Молочный дуб" data-finish-key=""><svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg>Добавить в корзину</button>
           <a class="btn btn--ghost" href="contacts.html">Задать вопрос</a>
         </div>
-        <div class="pricebox__note"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg> Доставка по Санкт-Петербургу — 2 500 ₽, сборка — 5% от стоимости мебели.</div>
+        <div class="pricebox__note"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg> Доставка по Санкт-Петербургу — 2 500 ₽, сборка — 5% от стоимости мебели. Цена — как на фабрике, без наценки салона.</div>
       </div>
 
       <ul class="pdp__ticks">
@@ -204,6 +205,7 @@
       <span class="p-chip">Медовый</span>
       <span class="p-chip">550 × 650 × 395 мм</span>
       <span class="p-chip">Арт. 1706</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>4 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
@@ -227,6 +229,7 @@
       <span class="p-chip">Медовый</span>
       <span class="p-chip">495 × 565 × 395 мм</span>
       <span class="p-chip">Арт. 1705</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>4 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
@@ -250,6 +253,7 @@
       <span class="p-chip">Горький шоколад</span>
       <span class="p-chip">395 × 650 × 550 мм</span>
       <span class="p-chip">Арт. 1704</span>
+      <span class="p-chip p-chip--fin"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>3 отделки</span>
     </div>
     <div class="p-card__foot">
       <div class="price">
@@ -330,7 +334,7 @@
   <div class="cart__foot" id="cartFoot" hidden></div>
 </aside>
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span id="toastText"></span></div>
-<script src="assets/js/products.js"></script>
-<script src="assets/js/site.js"></script>
+<script src="assets/js/products.js?v=20261230b"></script>
+<script src="assets/js/site.js?v=20261230b"></script>
 </body>
 </html>
