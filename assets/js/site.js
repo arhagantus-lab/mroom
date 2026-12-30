@@ -462,6 +462,32 @@
     });
   }
 
+  /* ------------------------------------------- смена фото героя по коллекциям */
+  function initHero() {
+    var hero = $('[data-hero]');
+    if (!hero) return;
+    var slides = $$('.hero__slide', hero);
+    if (slides.length < 2) return;
+    var i = 0;
+    for (var k = 0; k < slides.length; k++) {
+      if (slides[k].classList.contains('is-on')) { i = k; break; }
+    }
+    var period = parseFloat(hero.getAttribute('data-hero-interval')) || 60000;
+    var timer = null;
+    var next = function () {
+      slides[i].classList.remove('is-on');
+      i = (i + 1) % slides.length;
+      slides[i].classList.add('is-on');
+    };
+    var start = function () { if (!timer) timer = setInterval(next, period); };
+    var stop = function () { if (timer) { clearInterval(timer); timer = null; } };
+    /* не крутим в фоне: экономит батарею и трафик */
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop(); else start();
+    });
+    start();
+  }
+
   /* ------------------------------------------------- бегущая витрина */
   function initMarquee() {
     $$('[data-marquee]').forEach(function (m) {
@@ -555,6 +581,7 @@
     renderCart();
     initCatalog();
     initForms();
+    initHero();
     initMarquee();
     initReveal();
     initImageFallback();

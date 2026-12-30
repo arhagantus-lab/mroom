@@ -154,7 +154,11 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------- герой ---------- */
 .hero{position:relative;overflow:hidden;background:var(--ink);color:#F4ECE0;margin:20px 20px 26px;border-radius:28px}
 .hero__media{position:absolute;inset:0}
-.hero__media img{width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero__media img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  opacity:0;transition:opacity 2s ease;
+}
+.hero__media img.is-on{opacity:.5}
 .hero__media::after{
   content:"";position:absolute;inset:0;
   background:linear-gradient(105deg,rgba(14,11,8,.94) 0%,rgba(14,11,8,.72) 48%,rgba(14,11,8,.32) 100%);
@@ -313,6 +317,7 @@ ul{margin:0;padding:0;list-style:none}
   .marquee__track{animation:none}
   .marquee{overflow-x:auto;scrollbar-width:none}
   .marquee::-webkit-scrollbar{display:none}
+  .hero__media img{transition:none}
 }
 
 /* ---------- преимущества ---------- */
