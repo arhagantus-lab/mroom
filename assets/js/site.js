@@ -342,6 +342,12 @@
       $$('.thumb').forEach(function (t) { t.classList.remove('is-active'); });
       var val = $('#prVal');
       if (val && price) val.textContent = money(price);
+      var oldVal = Number(fin.getAttribute('data-old')) || 0;
+      var oldEl = $('#prOld');
+      if (oldEl) {
+        if (oldVal) { oldEl.textContent = money(oldVal); oldEl.hidden = false; }
+        else { oldEl.hidden = true; }
+      }
       ['#finLabel', '#finLabel2', '#pdpWood'].forEach(function (sel) {
         var el = $(sel);
         if (el && (label || wood)) el.textContent = sel === '#pdpWood' ? (wood || label) : label;
@@ -576,6 +582,62 @@
     }).observe(document.body || document.documentElement, { childList: true, subtree: true });
   }
 
+  /* --------------------------------------------------------- падающий снег */
+  function initSnow() {
+    var cv = document.getElementById('snow');
+    if (!cv || !cv.getContext) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var ctx = cv.getContext('2d');
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0, flakes = [], raf = null;
+    function makeFlake(anywhere) {
+      return {
+        x: Math.random() * W,
+        y: anywhere ? Math.random() * H : -6,
+        r: (Math.random() * 2.1 + 0.8) * dpr,
+        s: (Math.random() * 0.5 + 0.35) * dpr,
+        d: Math.random() * Math.PI * 2,
+        o: Math.random() * 0.5 + 0.4
+      };
+    }
+    function resize() {
+      W = cv.width = Math.floor(window.innerWidth * dpr);
+      H = cv.height = Math.floor(window.innerHeight * dpr);
+      cv.style.width = window.innerWidth + 'px';
+      cv.style.height = window.innerHeight + 'px';
+      var n = Math.round((window.innerWidth * window.innerHeight) / 24000);
+      n = Math.max(22, Math.min(120, n));
+      flakes = [];
+      for (var i = 0; i < n; i++) flakes.push(makeFlake(true));
+    }
+    function tick() {
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = 'rgba(255,255,255,.9)';
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i];
+        f.d += 0.01;
+        f.x += Math.cos(f.d) * 0.5 * dpr;
+        f.y += f.s;
+        if (f.y > H + 6) { f.y = -6; f.x = Math.random() * W; }
+        if (f.x > W + 6) f.x = -6; else if (f.x < -6) f.x = W + 6;
+        ctx.globalAlpha = f.o;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      raf = requestAnimationFrame(tick);
+    }
+    function start() { if (!raf) raf = requestAnimationFrame(tick); }
+    function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+    resize();
+    window.addEventListener('resize', resize);
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop(); else start();
+    });
+    start();
+  }
+
   /* -------------------------------------------------------------------- старт */
   function init() {
     renderCart();
@@ -585,6 +647,7 @@
     initMarquee();
     initReveal();
     initImageFallback();
+    initSnow();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

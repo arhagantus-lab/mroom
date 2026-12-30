@@ -109,6 +109,58 @@ ul{margin:0;padding:0;list-style:none}
 .topbar__mail{display:inline-flex;align-items:center;gap:7px}
 .topbar__mail .ic{width:15px;height:15px;color:var(--brass-l)}
 
+/* ---------- рождественская акция ---------- */
+.promo{
+  position:relative;z-index:70;overflow:hidden;
+  padding:9px 0 16px;
+  background:linear-gradient(120deg,#1E4B32 0%,#23603F 48%,#7E2A24 100%);
+  color:#F4EAD7;font-size:14.5px;
+}
+.promo__in{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;text-align:center}
+.promo__gift{display:inline-flex;color:#F1C56B}
+.promo__gift .ic{width:19px;height:19px}
+.promo__text{margin:0;font-size:14.5px;line-height:1.35}
+.promo__text b{color:#F6D68A;white-space:nowrap}
+.promo__cta{
+  display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;
+  padding:7px 15px;border-radius:999px;font-size:13px;font-weight:600;
+  color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.45);
+  transition:background .2s ease;
+}
+.promo__cta:hover{background:rgba(255,255,255,.24)}
+.promo__cta .ic{width:15px;height:15px}
+/* ленточки-флажки по верхнему краю */
+.promo__bunting{
+  position:absolute;left:0;right:0;top:-1px;height:11px;pointer-events:none;opacity:.95;
+  background-image:
+    conic-gradient(from 135deg at 50% 0,#E4574B 0 90deg,transparent 0),
+    conic-gradient(from 135deg at 50% 0,#F1C56B 0 90deg,transparent 0);
+  background-size:26px 11px,26px 11px;
+  background-position:0 0,13px 0;
+  background-repeat:repeat-x;
+}
+/* гирлянда с лампочками по нижнему краю */
+.promo__garland{
+  position:absolute;left:0;right:0;bottom:3px;height:10px;pointer-events:none;
+  background-image:
+    radial-gradient(circle at 5px 3px,#F7D24E 0 2.6px,rgba(247,210,78,0) 3px),
+    radial-gradient(circle at 5px 3px,#E4574B 0 2.6px,rgba(228,87,75,0) 3px),
+    radial-gradient(circle at 5px 3px,#8FD4A0 0 2.6px,rgba(143,212,160,0) 3px);
+  background-size:36px 10px,36px 10px,36px 10px;
+  background-position:0 0,12px 0,24px 0;
+  background-repeat:repeat-x;
+  filter:drop-shadow(0 0 3px rgba(247,210,78,.8));
+  animation:promoTwinkle 2.8s ease-in-out infinite;
+}
+@keyframes promoTwinkle{0%,100%{opacity:.5}50%{opacity:1}}
+
+/* снег (canvas на весь экран, не мешает кликам) */
+.snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+
+/* праздничный ярлык в списке тегов */
+.tag--promo{display:inline-flex;align-items:center;gap:7px;border-color:transparent;color:#FBE8C2;background:linear-gradient(120deg,#1E4B32,#7E2A24)}
+.tag--promo .ic{width:15px;height:15px}
+
 /* ---------- шапка ---------- */
 .header{position:sticky;top:0;z-index:80;background:rgba(251,248,243,.97);border-bottom:1px solid var(--line)}
 .header__in{display:flex;align-items:center;gap:26px;padding:16px 0}
@@ -653,6 +705,7 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
 @media (prefers-reduced-motion:reduce){
   .js .reveal{opacity:1;transform:none;transition:none}
   html{scroll-behavior:auto}
+  .promo__garland{animation:none;opacity:.85}
 }
 
 /* ---------- заглушка вместо отсутствующего фото ---------- */
@@ -705,6 +758,10 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
   .section{padding:60px 0}
   .hero__in{padding:64px 18px 56px}
   .hero__stats{display:grid;grid-template-columns:1fr 1fr;gap:20px 18px}
+  .promo{padding:8px 0 15px}
+  .promo__gift{display:none}
+  .promo__text{font-size:13.5px}
+  .promo__cta{padding:6px 13px;font-size:12.5px}
   .topbar__in{justify-content:center}
   .topbar__list{display:none}
   .topbar a{white-space:nowrap}
