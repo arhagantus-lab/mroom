@@ -480,6 +480,20 @@
       cards.forEach(function (c) { first.appendChild(c); });
       /* вторая копия — зеркало первой, чтобы петля была бесшовной */
       if (groups[1]) groups[1].innerHTML = first.innerHTML;
+      /* постоянная скорость: время круга считаем от длины ленты,
+         чтобы после добавления коллекций строка не «разгонялась» */
+      var speed = parseFloat(m.getAttribute('data-marquee-speed')) || 55;
+      var fit = function () {
+        var w = first.offsetWidth;
+        if (!w) return;
+        track.style.animationDuration = Math.round(w / speed) + 's';
+      };
+      fit();
+      var refit;
+      window.addEventListener('resize', function () {
+        clearTimeout(refit);
+        refit = setTimeout(fit, 150);
+      });
       /* на тач-устройствах останавливаем строку, пока палец на экране */
       var hold = function () { m.classList.add('is-paused'); };
       var release = function () { m.classList.remove('is-paused'); };
