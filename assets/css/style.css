@@ -787,3 +787,31 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
   .header__in{gap:10px;padding:12px 0}
   .cart-btn{padding:10px 13px;gap:7px}
 }
+
+/* ---------- статьи ---------- */
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-bottom:20px}
+.post-card{
+  display:flex;flex-direction:column;gap:12px;
+  padding:26px 24px;border-radius:18px;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);text-decoration:none;color:inherit;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.post-card:hover{transform:translateY(-3px);border-color:var(--brass-l);box-shadow:0 22px 40px -24px rgba(23,20,17,.5)}
+.post-card__meta{display:flex;gap:12px;align-items:center;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.post-card h3{margin:0;font-size:20px;line-height:1.28;color:var(--ink)}
+.post-card p{margin:0;color:var(--muted);line-height:1.6;font-size:15px}
+.post-card__more{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--brass-d)}
+.post-card__more .ic{width:15px;height:15px}
+.prose{max-width:800px;color:var(--ink-2)}
+.prose h2{margin:38px 0 14px;font-size:clamp(21px,2.3vw,29px);line-height:1.25;color:var(--ink)}
+.prose h3{margin:26px 0 10px;font-size:18.5px;color:var(--ink)}
+.prose p{margin:0 0 15px;line-height:1.75;font-size:16.5px}
+.prose ul,.prose ol{margin:0 0 18px;padding-left:24px;line-height:1.75;font-size:16.5px}
+.prose li{margin:7px 0}
+.prose strong{color:var(--ink)}
+.prose a{color:var(--brass-d);text-decoration:underline;text-underline-offset:2px}
+.prose blockquote{margin:22px 0;padding:16px 22px;border-left:3px solid var(--brass);background:var(--cream);border-radius:0 14px 14px 0;color:var(--ink-2)}
+.prose blockquote p:last-child{margin-bottom:0}
+.prose .note{margin:24px 0;padding:18px 22px;border-radius:14px;background:var(--cream);border:1px solid var(--line)}
+.prose .note p:last-child{margin-bottom:0}
+
