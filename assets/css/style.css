@@ -253,7 +253,7 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------- карточки товара ---------- */
 .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:24px}
 .p-card{
-  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;
   display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
 }
 .p-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--cream-2)}
