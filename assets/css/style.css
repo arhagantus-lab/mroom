@@ -285,6 +285,10 @@ ul{margin:0;padding:0;list-style:none}
 .feature .ic{width:30px;height:30px;color:var(--brass);margin-bottom:14px}
 .feature h3{font-size:18px;margin-bottom:8px}
 .feature p{font-size:14.5px;color:var(--muted);margin:0}
+.section--ink .feature h3{color:var(--ink)}
+.section--ink .feature{background:rgba(255,255,255,.95);border-color:rgba(255,255,255,.2)}
+/* ---------- секция с фотографией на фоне ---------- */
+.section--photo{position:relative;background-size:cover;background-position:center;background-repeat:no-repeat}
 
 /* ---------- баннер шоурума ---------- */
 .banner{
