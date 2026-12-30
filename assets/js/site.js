@@ -658,7 +658,7 @@
     var el = document.createElement('div');
     el.className = 'snowman';
     el.setAttribute('aria-hidden', 'true');
-    el.innerHTML = '<img class="snowman__art" src="assets/img/snowman.png?v=1" alt="" width="426" height="620" decoding="async">';
+    el.innerHTML = '<img class="snowman__art" src="assets/img/snowman.png?v=2" alt="" width="240" height="350" decoding="async">';
     document.body.appendChild(el);
     var hideTimer = null;
     function pop() {

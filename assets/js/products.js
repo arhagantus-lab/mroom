@@ -10,7 +10,7 @@ window.MROOM_PRODUCTS = {
     "price": 102280,
     "oldPrice": 113642,
     "dims": "980 × 480 × 1380 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-bar.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/vitrina-bar.jpg?v=20261230zb",
     "url": "tovar-vitrina-bar-bergen.html"
   },
   "bergen-vitrina-v-gostinuju": {
@@ -22,7 +22,7 @@ window.MROOM_PRODUCTS = {
     "price": 104800,
     "oldPrice": 116439,
     "dims": "1100 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-v-gostinuju.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/vitrina-v-gostinuju.jpg?v=20261230zb",
     "url": "tovar-vitrina-v-gostinuju-bergen.html"
   },
   "bergen-vitrina-2d-uzkaya": {
@@ -34,7 +34,7 @@ window.MROOM_PRODUCTS = {
     "price": 89210,
     "oldPrice": 99117,
     "dims": "780 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-2d-uzkaya.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/vitrina-2d-uzkaya.jpg?v=20261230zb",
     "url": "tovar-vitrina-2d-uzkaya-bergen.html"
   },
   "bergen-vitrina-1d": {
@@ -46,7 +46,7 @@ window.MROOM_PRODUCTS = {
     "price": 74480,
     "oldPrice": 82758,
     "dims": "610 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-1d.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/vitrina-1d.jpg?v=20261230zb",
     "url": "tovar-vitrina-1d-bergen.html"
   },
   "bergen-zerkalo-krugloe": {
@@ -58,7 +58,7 @@ window.MROOM_PRODUCTS = {
     "price": 12700,
     "oldPrice": 14113,
     "dims": "Ø 850 мм",
-    "image": "assets/img/cards/bergen/scene/zerkalo-krugloe.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/zerkalo-krugloe.jpg?v=20261230zb",
     "url": "tovar-zerkalo-krugloe-bergen.html"
   },
   "bergen-komod-bolshoj": {
@@ -70,7 +70,7 @@ window.MROOM_PRODUCTS = {
     "price": 94620,
     "oldPrice": 105136,
     "dims": "1100 × 525 × 1090 мм",
-    "image": "assets/img/cards/bergen/scene/komod-bolshoj.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/komod-bolshoj.jpg?v=20261230zb",
     "url": "tovar-komod-bolshoj-bergen.html"
   },
   "bergen-komod-gostinuju": {
@@ -82,7 +82,7 @@ window.MROOM_PRODUCTS = {
     "price": 101330,
     "oldPrice": 112589,
     "dims": "1660 × 480 × 855 мм",
-    "image": "assets/img/cards/bergen/scene/komod-gostinuju.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/komod-gostinuju.jpg?v=20261230zb",
     "url": "tovar-komod-gostinuju-bergen.html"
   },
   "bergen-komod-vysokij": {
@@ -94,7 +94,7 @@ window.MROOM_PRODUCTS = {
     "price": 88670,
     "oldPrice": 98524,
     "dims": "605 × 525 × 1435 мм",
-    "image": "assets/img/cards/bergen/scene/komod-vysokij.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/komod-vysokij.jpg?v=20261230zb",
     "url": "tovar-komod-vysokij-bergen.html"
   },
   "bergen-komod-2d": {
@@ -106,7 +106,7 @@ window.MROOM_PRODUCTS = {
     "price": 81410,
     "oldPrice": 90456,
     "dims": "1140 × 480 × 1000 мм",
-    "image": "assets/img/cards/bergen/scene/komod-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/komod-2d.jpg?v=20261230zb",
     "url": "tovar-komod-2d-bergen.html"
   },
   "bergen-komod-3d": {
@@ -118,7 +118,7 @@ window.MROOM_PRODUCTS = {
     "price": 112180,
     "oldPrice": 124640,
     "dims": "1660 × 480 × 1000 мм",
-    "image": "assets/img/cards/bergen/scene/komod-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/komod-3d.jpg?v=20261230zb",
     "url": "tovar-komod-3d-bergen.html"
   },
   "bergen-konsol": {
@@ -130,7 +130,7 @@ window.MROOM_PRODUCTS = {
     "price": 31540,
     "oldPrice": 35045,
     "dims": "1130 × 420 × 780 мм",
-    "image": "assets/img/cards/bergen/scene/konsol.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/konsol.jpg?v=20261230zb",
     "url": "tovar-konsol-bergen.html"
   },
   "bergen-krovat-1600": {
@@ -142,7 +142,7 @@ window.MROOM_PRODUCTS = {
     "price": 71410,
     "oldPrice": 79348,
     "dims": "1675 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-1600.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/krovat-1600.jpg?v=20261230zb",
     "url": "tovar-krovat-1600-bergen.html"
   },
   "bergen-krovat-1800": {
@@ -154,7 +154,7 @@ window.MROOM_PRODUCTS = {
     "price": 69710,
     "oldPrice": 77459,
     "dims": "1875 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-1800.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/krovat-1800.jpg?v=20261230zb",
     "url": "tovar-krovat-1800-bergen.html"
   },
   "bergen-krovat-soft-1600": {
@@ -166,7 +166,7 @@ window.MROOM_PRODUCTS = {
     "price": 81660,
     "oldPrice": 90730,
     "dims": "1675 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-soft-1600.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/krovat-soft-1600.jpg?v=20261230zb",
     "url": "tovar-krovat-soft-1600-bergen.html"
   },
   "bergen-podstavka": {
@@ -178,7 +178,7 @@ window.MROOM_PRODUCTS = {
     "price": 11550,
     "oldPrice": 12830,
     "dims": "280 × 600 × 280 мм",
-    "image": "assets/img/cards/bergen/scene/podstavka.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/podstavka.jpg?v=20261230zb",
     "url": "tovar-podstavka-bergen.html"
   },
   "bergen-stellazh": {
@@ -190,7 +190,7 @@ window.MROOM_PRODUCTS = {
     "price": 94400,
     "oldPrice": 104891,
     "dims": "1100 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/stellazh.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/stellazh.jpg?v=20261230zb",
     "url": "tovar-stellazh-bergen.html"
   },
   "bergen-stol-bolshoj": {
@@ -202,7 +202,7 @@ window.MROOM_PRODUCTS = {
     "price": 93050,
     "oldPrice": 103387,
     "dims": "1600 × 600 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-bolshoj.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/stol-bolshoj.jpg?v=20261230zb",
     "url": "tovar-stol-bolshoj-bergen.html"
   },
   "bergen-stol-malyj": {
@@ -214,7 +214,7 @@ window.MROOM_PRODUCTS = {
     "price": 61550,
     "oldPrice": 68394,
     "dims": "1200 × 600 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-malyj.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/stol-malyj.jpg?v=20261230zb",
     "url": "tovar-stol-malyj-bergen.html"
   },
   "bergen-stol-odnotumbovyj": {
@@ -226,7 +226,7 @@ window.MROOM_PRODUCTS = {
     "price": 67640,
     "oldPrice": 75151,
     "dims": "1400 × 700 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-odnotumbovyj.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/stol-odnotumbovyj.jpg?v=20261230zb",
     "url": "tovar-stol-odnotumbovyj-bergen.html"
   },
   "bergen-tumba-1y": {
@@ -238,7 +238,7 @@ window.MROOM_PRODUCTS = {
     "price": 25590,
     "oldPrice": 28433,
     "dims": "550 × 650 × 395 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-1y.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/tumba-1y.jpg?v=20261230zb",
     "url": "tovar-tumba-1y-bergen.html"
   },
   "bergen-tumba-2y": {
@@ -250,7 +250,7 @@ window.MROOM_PRODUCTS = {
     "price": 34280,
     "oldPrice": 38087,
     "dims": "495 × 565 × 395 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-2y.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/tumba-2y.jpg?v=20261230zb",
     "url": "tovar-tumba-2y-bergen.html"
   },
   "bergen-tumba-3y": {
@@ -262,7 +262,7 @@ window.MROOM_PRODUCTS = {
     "price": 46270,
     "oldPrice": 51415,
     "dims": "395 × 650 × 550 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-3y.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/tumba-3y.jpg?v=20261230zb",
     "url": "tovar-tumba-3y-bergen.html"
   },
   "bergen-tumba-tv": {
@@ -274,7 +274,7 @@ window.MROOM_PRODUCTS = {
     "price": 60620,
     "oldPrice": 67360,
     "dims": "1660 × 480 × 565 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-tv.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/tumba-tv.jpg?v=20261230zb",
     "url": "tovar-tumba-tv-bergen.html"
   },
   "bergen-shkaf-2d": {
@@ -286,7 +286,7 @@ window.MROOM_PRODUCTS = {
     "price": 145800,
     "oldPrice": 162003,
     "dims": "1100 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-2d.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-bergen.html"
   },
   "bergen-shkaf-2d-yashiki": {
@@ -298,7 +298,7 @@ window.MROOM_PRODUCTS = {
     "price": 152940,
     "oldPrice": 169938,
     "dims": "1100 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-2d-yashiki.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-2d-yashiki.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-yashiki-bergen.html"
   },
   "bergen-shkaf-3d": {
@@ -310,7 +310,7 @@ window.MROOM_PRODUCTS = {
     "price": 205790,
     "oldPrice": 228655,
     "dims": "1590 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-3d.jpg?v=20261230zb",
     "url": "tovar-shkaf-3d-bergen.html"
   },
   "bergen-shkaf-4d-yashiki": {
@@ -322,7 +322,7 @@ window.MROOM_PRODUCTS = {
     "price": 285650,
     "oldPrice": 317394,
     "dims": "2075 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-4d-yashiki.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-4d-yashiki.jpg?v=20261230zb",
     "url": "tovar-shkaf-4d-yashiki-bergen.html"
   },
   "bergen-zerkalo-shirokoe": {
@@ -334,7 +334,7 @@ window.MROOM_PRODUCTS = {
     "price": 13990,
     "oldPrice": 15540,
     "dims": "895 × 19 × 1680 мм",
-    "image": "assets/img/cards/bergen/scene/zerkalo-shirokoe.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/zerkalo-shirokoe.jpg?v=20261230zb",
     "url": "tovar-zerkalo-shirokoe-bergen.html"
   },
   "bergen-panel-krjuchki": {
@@ -346,7 +346,7 @@ window.MROOM_PRODUCTS = {
     "price": 17600,
     "oldPrice": 19560,
     "dims": "760 × 19 × 1680 мм",
-    "image": "assets/img/cards/bergen/scene/panel-krjuchki.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/panel-krjuchki.jpg?v=20261230zb",
     "url": "tovar-panel-krjuchki-bergen.html"
   },
   "bergen-panel-krjuchki-shirokaya": {
@@ -358,7 +358,7 @@ window.MROOM_PRODUCTS = {
     "price": 20090,
     "oldPrice": 22320,
     "dims": "895 × 19 × 1680 мм",
-    "image": "assets/img/cards/bergen/scene/panel-krjuchki-shirokaya.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/panel-krjuchki-shirokaya.jpg?v=20261230zb",
     "url": "tovar-panel-krjuchki-shirokaya-bergen.html"
   },
   "bergen-tumba-obuv": {
@@ -370,7 +370,7 @@ window.MROOM_PRODUCTS = {
     "price": 27000,
     "oldPrice": 30000,
     "dims": "895 × 400 × 500 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-obuv.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/tumba-obuv.jpg?v=20261230zb",
     "url": "tovar-tumba-obuv-bergen.html"
   },
   "bergen-tumba-obuv-vysokaya": {
@@ -382,7 +382,7 @@ window.MROOM_PRODUCTS = {
     "price": 42230,
     "oldPrice": 46920,
     "dims": "610 × 400 × 1100 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-obuv-vysokaya.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/tumba-obuv-vysokaya.jpg?v=20261230zb",
     "url": "tovar-tumba-obuv-vysokaya-bergen.html"
   },
   "bergen-tumba-obuv-shirokaya": {
@@ -394,7 +394,7 @@ window.MROOM_PRODUCTS = {
     "price": 30890,
     "oldPrice": 34320,
     "dims": "895 × 400 × 500 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-obuv-shirokaya.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/tumba-obuv-shirokaya.jpg?v=20261230zb",
     "url": "tovar-tumba-obuv-shirokaya-bergen.html"
   },
   "bergen-shkaf-3d-cokol": {
@@ -406,7 +406,7 @@ window.MROOM_PRODUCTS = {
     "price": 124250,
     "oldPrice": 138060,
     "dims": "1570 × 475 × 2240 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-3d-cokol.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-3d-cokol.jpg?v=20261230zb",
     "url": "tovar-shkaf-3d-cokol-bergen.html"
   },
   "bergen-shkaf-3d-cokol-antresol": {
@@ -418,7 +418,7 @@ window.MROOM_PRODUCTS = {
     "price": 164000,
     "oldPrice": 182220,
     "dims": "1520 × 450 × 2850 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-3d-cokol-antresol.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-3d-cokol-antresol.jpg?v=20261230zb",
     "url": "tovar-shkaf-3d-cokol-antresol-bergen.html"
   },
   "bergen-shkaf-4d-cokol": {
@@ -430,7 +430,7 @@ window.MROOM_PRODUCTS = {
     "price": 148610,
     "oldPrice": 165120,
     "dims": "2060 × 625 × 2240 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-4d-cokol.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-4d-cokol.jpg?v=20261230zb",
     "url": "tovar-shkaf-4d-cokol-bergen.html"
   },
   "bergen-shkaf-4d-cokol-antresol": {
@@ -442,7 +442,7 @@ window.MROOM_PRODUCTS = {
     "price": 195590,
     "oldPrice": 217320,
     "dims": "2060 × 625 × 2850 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-4d-cokol-antresol.jpg?v=20261230za",
+    "image": "assets/img/cards/bergen/scene/shkaf-4d-cokol-antresol.jpg?v=20261230zb",
     "url": "tovar-shkaf-4d-cokol-antresol-bergen.html"
   },
   "sylvia-komod-4y": {
@@ -454,7 +454,7 @@ window.MROOM_PRODUCTS = {
     "price": 81740,
     "oldPrice": 90821,
     "dims": "1085 × 483 × 1070 мм",
-    "image": "assets/img/cards/sylvia/scene/komod-4y.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/komod-4y.jpg?v=20261230zb",
     "url": "tovar-komod-4y-sylvia.html"
   },
   "sylvia-komod-2d": {
@@ -466,7 +466,7 @@ window.MROOM_PRODUCTS = {
     "price": 69260,
     "oldPrice": 76960,
     "dims": "1084 × 483 × 890 мм",
-    "image": "assets/img/cards/sylvia/scene/komod-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/komod-2d.jpg?v=20261230zb",
     "url": "tovar-komod-2d-sylvia.html"
   },
   "sylvia-komod-2d-4y": {
@@ -478,7 +478,7 @@ window.MROOM_PRODUCTS = {
     "price": 89130,
     "oldPrice": 99028,
     "dims": "1534 × 483 × 890 мм",
-    "image": "assets/img/cards/sylvia/scene/komod-2d-4y.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/komod-2d-4y.jpg?v=20261230zb",
     "url": "tovar-komod-2d-4y-sylvia.html"
   },
   "sylvia-komod-3d": {
@@ -490,7 +490,7 @@ window.MROOM_PRODUCTS = {
     "price": 80840,
     "oldPrice": 89823,
     "dims": "1534 × 483 × 890 мм",
-    "image": "assets/img/cards/sylvia/scene/komod-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/komod-3d.jpg?v=20261230zb",
     "url": "tovar-komod-3d-sylvia.html"
   },
   "sylvia-komod-vysokij": {
@@ -502,7 +502,7 @@ window.MROOM_PRODUCTS = {
     "price": 77050,
     "oldPrice": 85609,
     "dims": "634 × 483 × 1325 мм",
-    "image": "assets/img/cards/sylvia/scene/komod-vysokij.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/komod-vysokij.jpg?v=20261230zb",
     "url": "tovar-komod-vysokij-sylvia.html"
   },
   "sylvia-komod-glubokij": {
@@ -514,7 +514,7 @@ window.MROOM_PRODUCTS = {
     "price": 87230,
     "oldPrice": 96921,
     "dims": "1085 × 620 × 1070 мм",
-    "image": "assets/img/cards/sylvia/scene/komod-glubokij.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/komod-glubokij.jpg?v=20261230zb",
     "url": "tovar-komod-glubokij-sylvia.html"
   },
   "sylvia-tumba-2y": {
@@ -526,7 +526,7 @@ window.MROOM_PRODUCTS = {
     "price": 34930,
     "oldPrice": 38812,
     "dims": "634 × 450 × 630 мм",
-    "image": "assets/img/cards/sylvia/scene/tumba-2y.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/tumba-2y.jpg?v=20261230zb",
     "url": "tovar-tumba-2y-sylvia.html"
   },
   "sylvia-tumba-3y": {
@@ -538,7 +538,7 @@ window.MROOM_PRODUCTS = {
     "price": 43220,
     "oldPrice": 48017,
     "dims": "634 × 450 × 670 мм",
-    "image": "assets/img/cards/sylvia/scene/tumba-3y.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/tumba-3y.jpg?v=20261230zb",
     "url": "tovar-tumba-3y-sylvia.html"
   },
   "sylvia-tumba-tv": {
@@ -550,7 +550,7 @@ window.MROOM_PRODUCTS = {
     "price": 52400,
     "oldPrice": 58219,
     "dims": "1534 × 483 × 710 мм",
-    "image": "assets/img/cards/sylvia/scene/tumba-tv.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/tumba-tv.jpg?v=20261230zb",
     "url": "tovar-tumba-tv-sylvia.html"
   },
   "sylvia-tumba-tv-bolshaya": {
@@ -562,7 +562,7 @@ window.MROOM_PRODUCTS = {
     "price": 66170,
     "oldPrice": 73522,
     "dims": "1534 × 483 × 710 мм",
-    "image": "assets/img/cards/sylvia/scene/tumba-tv-bolshaya.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/tumba-tv-bolshaya.jpg?v=20261230zb",
     "url": "tovar-tumba-tv-bolshaya-sylvia.html"
   },
   "sylvia-tumba-shirokaya": {
@@ -574,7 +574,7 @@ window.MROOM_PRODUCTS = {
     "price": 72660,
     "oldPrice": 80730,
     "dims": "1984 × 483 × 620 мм",
-    "image": "assets/img/cards/sylvia/scene/tumba-shirokaya.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/tumba-shirokaya.jpg?v=20261230zb",
     "url": "tovar-tumba-shirokaya-sylvia.html"
   },
   "sylvia-shkaf-2d": {
@@ -586,7 +586,7 @@ window.MROOM_PRODUCTS = {
     "price": 83340,
     "oldPrice": 92595,
     "dims": "1015 × 535 × 2289 мм",
-    "image": "assets/img/cards/sylvia/scene/shkaf-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/shkaf-2d.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-sylvia.html"
   },
   "sylvia-shkaf-2d-5y": {
@@ -598,7 +598,7 @@ window.MROOM_PRODUCTS = {
     "price": 95210,
     "oldPrice": 105792,
     "dims": "514 × 633 × 2355 мм",
-    "image": "assets/img/cards/sylvia/scene/shkaf-2d-5y.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/shkaf-2d-5y.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-5y-sylvia.html"
   },
   "sylvia-shkaf-2d-zerkala": {
@@ -610,7 +610,7 @@ window.MROOM_PRODUCTS = {
     "price": 87530,
     "oldPrice": 97253,
     "dims": "896 × 600 × 2289 мм",
-    "image": "assets/img/cards/sylvia/scene/shkaf-2d-zerkala.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/shkaf-2d-zerkala.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-zerkala-sylvia.html"
   },
   "sylvia-shkaf-3d": {
@@ -622,7 +622,7 @@ window.MROOM_PRODUCTS = {
     "price": 127180,
     "oldPrice": 141310,
     "dims": "1463 × 600 × 2289 мм",
-    "image": "assets/img/cards/sylvia/scene/shkaf-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/shkaf-3d.jpg?v=20261230zb",
     "url": "tovar-shkaf-3d-sylvia.html"
   },
   "sylvia-shkaf-4d-zerkala": {
@@ -634,7 +634,7 @@ window.MROOM_PRODUCTS = {
     "price": 188830,
     "oldPrice": 209810,
     "dims": "2035 × 600 × 2289 мм",
-    "image": "assets/img/cards/sylvia/scene/shkaf-4d-zerkala.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/shkaf-4d-zerkala.jpg?v=20261230zb",
     "url": "tovar-shkaf-4d-zerkala-sylvia.html"
   },
   "sylvia-shkaf-knig-2d": {
@@ -646,7 +646,7 @@ window.MROOM_PRODUCTS = {
     "price": 79780,
     "oldPrice": 88648,
     "dims": "900 × 371 × 2284 мм",
-    "image": "assets/img/cards/sylvia/scene/shkaf-knig-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/shkaf-knig-2d.jpg?v=20261230zb",
     "url": "tovar-shkaf-knig-2d-sylvia.html"
   },
   "sylvia-stol-1900": {
@@ -658,7 +658,7 @@ window.MROOM_PRODUCTS = {
     "price": 47310,
     "oldPrice": 52563,
     "dims": "1500/1900 × 800 × 760 мм",
-    "image": "assets/img/cards/sylvia/scene/stol-1900.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/stol-1900.jpg?v=20261230zb",
     "url": "tovar-stol-1900-sylvia.html"
   },
   "sylvia-stol-2100": {
@@ -670,7 +670,7 @@ window.MROOM_PRODUCTS = {
     "price": 58760,
     "oldPrice": 65293,
     "dims": "1700/2100 × 845 × 775 мм",
-    "image": "assets/img/cards/sylvia/scene/stol-2100.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/stol-2100.jpg?v=20261230zb",
     "url": "tovar-stol-2100-sylvia.html"
   },
   "sylvia-stol-chajnyj": {
@@ -682,7 +682,7 @@ window.MROOM_PRODUCTS = {
     "price": 42220,
     "oldPrice": 46907,
     "dims": "600 × 600 × 755 мм",
-    "image": "assets/img/cards/sylvia/scene/stol-chajnyj.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/stol-chajnyj.jpg?v=20261230zb",
     "url": "tovar-stol-chajnyj-sylvia.html"
   },
   "sylvia-stol-zhurnalnyj": {
@@ -694,7 +694,7 @@ window.MROOM_PRODUCTS = {
     "price": 29340,
     "oldPrice": 32602,
     "dims": "900 × 560 × 555 мм",
-    "image": "assets/img/cards/sylvia/scene/stol-zhurnalnyj.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/stol-zhurnalnyj.jpg?v=20261230zb",
     "url": "tovar-stol-zhurnalnyj-sylvia.html"
   },
   "sylvia-stol-tualetnyj": {
@@ -706,7 +706,7 @@ window.MROOM_PRODUCTS = {
     "price": 58780,
     "oldPrice": 65316,
     "dims": "1350 × 400 × 780 мм",
-    "image": "assets/img/cards/sylvia/scene/stol-tualetnyj.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/stol-tualetnyj.jpg?v=20261230zb",
     "url": "tovar-stol-tualetnyj-sylvia.html"
   },
   "sylvia-vitrina-posuda-2d": {
@@ -718,7 +718,7 @@ window.MROOM_PRODUCTS = {
     "price": 136310,
     "oldPrice": 151458,
     "dims": "1110 × 479 × 2320 мм",
-    "image": "assets/img/cards/sylvia/scene/vitrina-posuda-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/vitrina-posuda-2d.jpg?v=20261230zb",
     "url": "tovar-vitrina-posuda-2d-sylvia.html"
   },
   "sylvia-vitrina-posuda-1d": {
@@ -730,7 +730,7 @@ window.MROOM_PRODUCTS = {
     "price": 91140,
     "oldPrice": 101267,
     "dims": "660 × 479 × 2320 мм",
-    "image": "assets/img/cards/sylvia/scene/vitrina-posuda-1d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/vitrina-posuda-1d.jpg?v=20261230zb",
     "url": "tovar-vitrina-posuda-1d-sylvia.html"
   },
   "sylvia-vitrina-knigi-2d": {
@@ -742,7 +742,7 @@ window.MROOM_PRODUCTS = {
     "price": 108910,
     "oldPrice": 121006,
     "dims": "1110 × 479 × 2320 мм",
-    "image": "assets/img/cards/sylvia/scene/vitrina-knigi-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/vitrina-knigi-2d.jpg?v=20261230zb",
     "url": "tovar-vitrina-knigi-2d-sylvia.html"
   },
   "sylvia-krovat-160": {
@@ -754,7 +754,7 @@ window.MROOM_PRODUCTS = {
     "price": 106390,
     "oldPrice": 118212,
     "dims": "1693 × 2119 × 1180 мм",
-    "image": "assets/img/cards/sylvia/scene/krovat-160.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/krovat-160.jpg?v=20261230zb",
     "url": "tovar-krovat-160-sylvia.html"
   },
   "sylvia-krovat-180": {
@@ -766,7 +766,7 @@ window.MROOM_PRODUCTS = {
     "price": 108690,
     "oldPrice": 120763,
     "dims": "1893 × 2119 × 1180 мм",
-    "image": "assets/img/cards/sylvia/scene/krovat-180.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/krovat-180.jpg?v=20261230zb",
     "url": "tovar-krovat-180-sylvia.html"
   },
   "sylvia-zerkalo": {
@@ -778,7 +778,7 @@ window.MROOM_PRODUCTS = {
     "price": 13970,
     "oldPrice": 15525,
     "dims": "520 × 21 × 1268 мм",
-    "image": "assets/img/cards/sylvia/scene/zerkalo.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/zerkalo.jpg?v=20261230zb",
     "url": "tovar-zerkalo-sylvia.html"
   },
   "sylvia-zerkalo-vysokoe": {
@@ -790,7 +790,7 @@ window.MROOM_PRODUCTS = {
     "price": 23360,
     "oldPrice": 25950,
     "dims": "720 × 21 × 2284 мм",
-    "image": "assets/img/cards/sylvia/scene/zerkalo-vysokoe.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/zerkalo-vysokoe.jpg?v=20261230zb",
     "url": "tovar-zerkalo-vysokoe-sylvia.html"
   },
   "sylvia-zerkalo-1300": {
@@ -802,7 +802,7 @@ window.MROOM_PRODUCTS = {
     "price": 25450,
     "oldPrice": 28278,
     "dims": "1300 × 67 × 956 мм",
-    "image": "assets/img/cards/sylvia/scene/zerkalo-1300.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/zerkalo-1300.jpg?v=20261230zb",
     "url": "tovar-zerkalo-1300-sylvia.html"
   },
   "sylvia-vinoteka": {
@@ -814,7 +814,7 @@ window.MROOM_PRODUCTS = {
     "price": 168870,
     "oldPrice": 187630,
     "dims": "1400 × 400 × 1200 мм",
-    "image": "assets/img/cards/sylvia/scene/vinoteka.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/vinoteka.jpg?v=20261230zb",
     "url": "tovar-vinoteka-sylvia.html"
   },
   "sylvia-sekciya-bar": {
@@ -826,7 +826,7 @@ window.MROOM_PRODUCTS = {
     "price": 89820,
     "oldPrice": 99804,
     "dims": "1084 × 483 × 1611 мм",
-    "image": "assets/img/cards/sylvia/scene/sekciya-bar.jpg?v=20261230za",
+    "image": "assets/img/cards/sylvia/scene/sekciya-bar.jpg?v=20261230zb",
     "url": "tovar-sekciya-bar-sylvia.html"
   },
   "cosmo-shkaf-2d": {
@@ -838,7 +838,7 @@ window.MROOM_PRODUCTS = {
     "price": 85530,
     "oldPrice": 95035,
     "dims": "1000 × 580 × 2370 мм",
-    "image": "assets/img/cards/cosmo/scene/shkaf-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/shkaf-2d.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-cosmo.html"
   },
   "cosmo-shkaf-1d": {
@@ -850,7 +850,7 @@ window.MROOM_PRODUCTS = {
     "price": 68010,
     "oldPrice": 75570,
     "dims": "500 × 580 × 2370 мм",
-    "image": "assets/img/cards/cosmo/scene/shkaf-1d.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/shkaf-1d.jpg?v=20261230zb",
     "url": "tovar-shkaf-1d-cosmo.html"
   },
   "cosmo-vitrina-2d": {
@@ -862,7 +862,7 @@ window.MROOM_PRODUCTS = {
     "price": 127780,
     "oldPrice": 141980,
     "dims": "1160 × 450 × 2060 мм",
-    "image": "assets/img/cards/cosmo/scene/vitrina-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/vitrina-2d.jpg?v=20261230zb",
     "url": "tovar-vitrina-2d-cosmo.html"
   },
   "cosmo-vitrina-1d": {
@@ -874,7 +874,7 @@ window.MROOM_PRODUCTS = {
     "price": 78320,
     "oldPrice": 87020,
     "dims": "600 × 450 × 2060 мм",
-    "image": "assets/img/cards/cosmo/scene/vitrina-1d.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/vitrina-1d.jpg?v=20261230zb",
     "url": "tovar-vitrina-1d-cosmo.html"
   },
   "cosmo-komod-3y": {
@@ -886,7 +886,7 @@ window.MROOM_PRODUCTS = {
     "price": 73170,
     "oldPrice": 81295,
     "dims": "1100 × 450 × 960 мм",
-    "image": "assets/img/cards/cosmo/scene/komod-3y.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/komod-3y.jpg?v=20261230zb",
     "url": "tovar-komod-3y-cosmo.html"
   },
   "cosmo-komod-4y-uzkij": {
@@ -898,7 +898,7 @@ window.MROOM_PRODUCTS = {
     "price": 56680,
     "oldPrice": 62975,
     "dims": "700 × 450 × 1200 мм",
-    "image": "assets/img/cards/cosmo/scene/komod-4y-uzkij.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/komod-4y-uzkij.jpg?v=20261230zb",
     "url": "tovar-komod-4y-uzkij-cosmo.html"
   },
   "cosmo-komod-4y-shirokij": {
@@ -910,7 +910,7 @@ window.MROOM_PRODUCTS = {
     "price": 72140,
     "oldPrice": 80150,
     "dims": "1600 × 450 × 800 мм",
-    "image": "assets/img/cards/cosmo/scene/komod-4y-shirokij.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/komod-4y-shirokij.jpg?v=20261230zb",
     "url": "tovar-komod-4y-shirokij-cosmo.html"
   },
   "cosmo-komod-3d": {
@@ -922,7 +922,7 @@ window.MROOM_PRODUCTS = {
     "price": 73170,
     "oldPrice": 81295,
     "dims": "1800 × 450 × 800 мм",
-    "image": "assets/img/cards/cosmo/scene/komod-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/komod-3d.jpg?v=20261230zb",
     "url": "tovar-komod-3d-cosmo.html"
   },
   "cosmo-tumba-prikrovatnaya": {
@@ -934,7 +934,7 @@ window.MROOM_PRODUCTS = {
     "price": 25250,
     "oldPrice": 28052,
     "dims": "490 × 450 × 390 мм",
-    "image": "assets/img/cards/cosmo/scene/tumba-prikrovatnaya.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/tumba-prikrovatnaya.jpg?v=20261230zb",
     "url": "tovar-tumba-prikrovatnaya-cosmo.html"
   },
   "cosmo-tumba-tv-4y": {
@@ -946,7 +946,7 @@ window.MROOM_PRODUCTS = {
     "price": 69040,
     "oldPrice": 76715,
     "dims": "1800 × 450 × 600 мм",
-    "image": "assets/img/cards/cosmo/scene/tumba-tv-4y.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/tumba-tv-4y.jpg?v=20261230zb",
     "url": "tovar-tumba-tv-4y-cosmo.html"
   },
   "cosmo-tumba-tv-3y": {
@@ -958,7 +958,7 @@ window.MROOM_PRODUCTS = {
     "price": 65950,
     "oldPrice": 73280,
     "dims": "1800 × 450 × 600 мм",
-    "image": "assets/img/cards/cosmo/scene/tumba-tv-3y.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/tumba-tv-3y.jpg?v=20261230zb",
     "url": "tovar-tumba-tv-3y-cosmo.html"
   },
   "cosmo-stol-konsolnyj": {
@@ -970,7 +970,7 @@ window.MROOM_PRODUCTS = {
     "price": 48430,
     "oldPrice": 53815,
     "dims": "1100 × 400 × 800 мм",
-    "image": "assets/img/cards/cosmo/scene/stol-konsolnyj.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/stol-konsolnyj.jpg?v=20261230zb",
     "url": "tovar-stol-konsolnyj-cosmo.html"
   },
   "cosmo-zerkalo-krugloe": {
@@ -982,7 +982,7 @@ window.MROOM_PRODUCTS = {
     "price": 16490,
     "oldPrice": 18320,
     "dims": "⌀850 × 25 мм",
-    "image": "assets/img/cards/cosmo/scene/zerkalo-krugloe.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/zerkalo-krugloe.jpg?v=20261230zb",
     "url": "tovar-zerkalo-krugloe-cosmo.html"
   },
   "cosmo-krovat-soft-1600": {
@@ -994,7 +994,7 @@ window.MROOM_PRODUCTS = {
     "price": 87590,
     "oldPrice": 97325,
     "dims": "1680 × 2140 × 1240 мм",
-    "image": "assets/img/cards/cosmo/scene/krovat-soft-1600.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/krovat-soft-1600.jpg?v=20261230zb",
     "url": "tovar-krovat-soft-1600-cosmo.html"
   },
   "cosmo-krovat-soft-1800": {
@@ -1006,7 +1006,7 @@ window.MROOM_PRODUCTS = {
     "price": 92750,
     "oldPrice": 103050,
     "dims": "1880 × 2140 × 1240 мм",
-    "image": "assets/img/cards/cosmo/scene/krovat-soft-1800.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/krovat-soft-1800.jpg?v=20261230zb",
     "url": "tovar-krovat-soft-1800-cosmo.html"
   },
   "cosmo-puf-shirokij": {
@@ -1018,7 +1018,7 @@ window.MROOM_PRODUCTS = {
     "price": 26790,
     "oldPrice": 29770,
     "dims": "1200 × 400 × 460 мм",
-    "image": "assets/img/cards/cosmo/scene/puf-shirokij.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/puf-shirokij.jpg?v=20261230zb",
     "url": "tovar-puf-shirokij-cosmo.html"
   },
   "cosmo-puf-uzkij": {
@@ -1030,7 +1030,7 @@ window.MROOM_PRODUCTS = {
     "price": 16490,
     "oldPrice": 18320,
     "dims": "500 × 400 × 460 мм",
-    "image": "assets/img/cards/cosmo/scene/puf-uzkij.jpg?v=20261230za",
+    "image": "assets/img/cards/cosmo/scene/puf-uzkij.jpg?v=20261230zb",
     "url": "tovar-puf-uzkij-cosmo.html"
   },
   "florence-shkaf-2d": {
@@ -1042,7 +1042,7 @@ window.MROOM_PRODUCTS = {
     "price": 185640,
     "oldPrice": 206264,
     "dims": "1130 × 650 × 2400 мм",
-    "image": "assets/img/cards/florence/scene/shkaf-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/shkaf-2d.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-florence.html"
   },
   "florence-shkaf-2d-prihozhij": {
@@ -1054,7 +1054,7 @@ window.MROOM_PRODUCTS = {
     "price": 153570,
     "oldPrice": 170634,
     "dims": "1127 × 407 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/shkaf-2d-prihozhij.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/shkaf-2d-prihozhij.jpg?v=20261230zb",
     "url": "tovar-shkaf-2d-prihozhij-florence.html"
   },
   "florence-shkaf-3d": {
@@ -1066,7 +1066,7 @@ window.MROOM_PRODUCTS = {
     "price": 223810,
     "oldPrice": 248680,
     "dims": "1580 × 650 × 2400 мм",
-    "image": "assets/img/cards/florence/scene/shkaf-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/shkaf-3d.jpg?v=20261230zb",
     "url": "tovar-shkaf-3d-florence.html"
   },
   "florence-shkaf-4d": {
@@ -1078,7 +1078,7 @@ window.MROOM_PRODUCTS = {
     "price": 266150,
     "oldPrice": 295721,
     "dims": "2040 × 650 × 2400 мм",
-    "image": "assets/img/cards/florence/scene/shkaf-4d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/shkaf-4d.jpg?v=20261230zb",
     "url": "tovar-shkaf-4d-florence.html"
   },
   "florence-shkaf-5d": {
@@ -1090,7 +1090,7 @@ window.MROOM_PRODUCTS = {
     "price": 332810,
     "oldPrice": 369786,
     "dims": "2490 × 650 × 2400 мм",
-    "image": "assets/img/cards/florence/scene/shkaf-5d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/shkaf-5d.jpg?v=20261230zb",
     "url": "tovar-shkaf-5d-florence.html"
   },
   "florence-vitrina-1d-levaya": {
@@ -1102,7 +1102,7 @@ window.MROOM_PRODUCTS = {
     "price": 123240,
     "oldPrice": 136931,
     "dims": "670 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-1d-levaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-1d-levaya.jpg?v=20261230zb",
     "url": "tovar-vitrina-1d-levaya-florence.html"
   },
   "florence-vitrina-1d-pravaya": {
@@ -1114,7 +1114,7 @@ window.MROOM_PRODUCTS = {
     "price": 123240,
     "oldPrice": 136931,
     "dims": "670 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-1d-pravaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-1d-pravaya.jpg?v=20261230zb",
     "url": "tovar-vitrina-1d-pravaya-florence.html"
   },
   "florence-vitrina-3d": {
@@ -1126,7 +1126,7 @@ window.MROOM_PRODUCTS = {
     "price": 251160,
     "oldPrice": 279071,
     "dims": "1610 × 500 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-3d.jpg?v=20261230zb",
     "url": "tovar-vitrina-3d-florence.html"
   },
   "florence-vitrina-2d": {
@@ -1138,7 +1138,7 @@ window.MROOM_PRODUCTS = {
     "price": 234470,
     "oldPrice": 260525,
     "dims": "1130 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-2d.jpg?v=20261230zb",
     "url": "tovar-vitrina-2d-florence.html"
   },
   "florence-vitrina-1d-yashik-pravaya": {
@@ -1150,7 +1150,7 @@ window.MROOM_PRODUCTS = {
     "price": 126060,
     "oldPrice": 140063,
     "dims": "670 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-1d-yashik-pravaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-1d-yashik-pravaya.jpg?v=20261230zb",
     "url": "tovar-vitrina-1d-yashik-pravaya-florence.html"
   },
   "florence-vitrina-1d-yashik-levaya": {
@@ -1162,7 +1162,7 @@ window.MROOM_PRODUCTS = {
     "price": 126060,
     "oldPrice": 140063,
     "dims": "670 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-1d-yashik-levaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-1d-yashik-levaya.jpg?v=20261230zb",
     "url": "tovar-vitrina-1d-yashik-levaya-florence.html"
   },
   "florence-vitrina-knig-pravaya": {
@@ -1174,7 +1174,7 @@ window.MROOM_PRODUCTS = {
     "price": 126060,
     "oldPrice": 140063,
     "dims": "670 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-knig-pravaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-knig-pravaya.jpg?v=20261230zb",
     "url": "tovar-vitrina-knig-pravaya-florence.html"
   },
   "florence-vitrina-knig-levaya": {
@@ -1186,7 +1186,7 @@ window.MROOM_PRODUCTS = {
     "price": 126060,
     "oldPrice": 140063,
     "dims": "670 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/vitrina-knig-levaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/vitrina-knig-levaya.jpg?v=20261230zb",
     "url": "tovar-vitrina-knig-levaya-florence.html"
   },
   "florence-biblioteka-5d": {
@@ -1198,7 +1198,7 @@ window.MROOM_PRODUCTS = {
     "price": 339100,
     "oldPrice": 376783,
     "dims": "2490 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/biblioteka-5d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/biblioteka-5d.jpg?v=20261230zb",
     "url": "tovar-biblioteka-5d-florence.html"
   },
   "florence-biblioteka-4d": {
@@ -1210,7 +1210,7 @@ window.MROOM_PRODUCTS = {
     "price": 269540,
     "oldPrice": 299488,
     "dims": "2040 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/biblioteka-4d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/biblioteka-4d.jpg?v=20261230zb",
     "url": "tovar-biblioteka-4d-florence.html"
   },
   "florence-biblioteka-3d": {
@@ -1222,7 +1222,7 @@ window.MROOM_PRODUCTS = {
     "price": 219550,
     "oldPrice": 243948,
     "dims": "1580 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/biblioteka-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/biblioteka-3d.jpg?v=20261230zb",
     "url": "tovar-biblioteka-3d-florence.html"
   },
   "florence-biblioteka-2d": {
@@ -1234,7 +1234,7 @@ window.MROOM_PRODUCTS = {
     "price": 149780,
     "oldPrice": 166421,
     "dims": "1130 × 410 × 2100 мм",
-    "image": "assets/img/cards/florence/scene/biblioteka-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/biblioteka-2d.jpg?v=20261230zb",
     "url": "tovar-biblioteka-2d-florence.html"
   },
   "florence-komod-vysokij": {
@@ -1246,7 +1246,7 @@ window.MROOM_PRODUCTS = {
     "price": 116650,
     "oldPrice": 129616,
     "dims": "700 × 500 × 1380 мм",
-    "image": "assets/img/cards/florence/scene/komod-vysokij.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/komod-vysokij.jpg?v=20261230zb",
     "url": "tovar-komod-vysokij-florence.html"
   },
   "florence-komod-4y": {
@@ -1258,7 +1258,7 @@ window.MROOM_PRODUCTS = {
     "price": 125090,
     "oldPrice": 138984,
     "dims": "1300 × 500 × 900 мм",
-    "image": "assets/img/cards/florence/scene/komod-4y.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/komod-4y.jpg?v=20261230zb",
     "url": "tovar-komod-4y-florence.html"
   },
   "florence-komod-2d": {
@@ -1270,7 +1270,7 @@ window.MROOM_PRODUCTS = {
     "price": 108510,
     "oldPrice": 120566,
     "dims": "1110 × 500 × 900 мм",
-    "image": "assets/img/cards/florence/scene/komod-2d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/komod-2d.jpg?v=20261230zb",
     "url": "tovar-komod-2d-florence.html"
   },
   "florence-komod-3d": {
@@ -1282,7 +1282,7 @@ window.MROOM_PRODUCTS = {
     "price": 155020,
     "oldPrice": 172244,
     "dims": "900 × 500 × 1560 мм",
-    "image": "assets/img/cards/florence/scene/komod-3d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/komod-3d.jpg?v=20261230zb",
     "url": "tovar-komod-3d-florence.html"
   },
   "florence-komod-4d": {
@@ -1294,7 +1294,7 @@ window.MROOM_PRODUCTS = {
     "price": 190870,
     "oldPrice": 212075,
     "dims": "2020 × 500 × 900 мм",
-    "image": "assets/img/cards/florence/scene/komod-4d.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/komod-4d.jpg?v=20261230zb",
     "url": "tovar-komod-4d-florence.html"
   },
   "florence-tumba-prikrovatnaya": {
@@ -1306,7 +1306,7 @@ window.MROOM_PRODUCTS = {
     "price": 51740,
     "oldPrice": 57488,
     "dims": "600 × 420 × 640 мм",
-    "image": "assets/img/cards/florence/scene/tumba-prikrovatnaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/tumba-prikrovatnaya.jpg?v=20261230zb",
     "url": "tovar-tumba-prikrovatnaya-florence.html"
   },
   "florence-tumba-tv-bolshaya": {
@@ -1318,7 +1318,7 @@ window.MROOM_PRODUCTS = {
     "price": 121790,
     "oldPrice": 135321,
     "dims": "1900 × 600 × 500 мм",
-    "image": "assets/img/cards/florence/scene/tumba-tv-bolshaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/tumba-tv-bolshaya.jpg?v=20261230zb",
     "url": "tovar-tumba-tv-bolshaya-florence.html"
   },
   "florence-tumba-tv-malaya": {
@@ -1330,7 +1330,7 @@ window.MROOM_PRODUCTS = {
     "price": 68500,
     "oldPrice": 76107,
     "dims": "1300 × 500 × 500 мм",
-    "image": "assets/img/cards/florence/scene/tumba-tv-malaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/tumba-tv-malaya.jpg?v=20261230zb",
     "url": "tovar-tumba-tv-malaya-florence.html"
   },
   "florence-tumba-otkidnaya": {
@@ -1342,7 +1342,7 @@ window.MROOM_PRODUCTS = {
     "price": 47480,
     "oldPrice": 52756,
     "dims": "659 × 400 × 440 мм",
-    "image": "assets/img/cards/florence/scene/tumba-otkidnaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/tumba-otkidnaya.jpg?v=20261230zb",
     "url": "tovar-tumba-otkidnaya-florence.html"
   },
   "florence-tumba-1d-1y-levaya": {
@@ -1354,7 +1354,7 @@ window.MROOM_PRODUCTS = {
     "price": 59160,
     "oldPrice": 65730,
     "dims": "659 × 400 × 885 мм",
-    "image": "assets/img/cards/florence/scene/tumba-1d-1y-levaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/tumba-1d-1y-levaya.jpg?v=20261230zb",
     "url": "tovar-tumba-1d-1y-levaya-florence.html"
   },
   "florence-tumba-1d-1y-pravaya": {
@@ -1366,7 +1366,7 @@ window.MROOM_PRODUCTS = {
     "price": 59160,
     "oldPrice": 65730,
     "dims": "659 × 400 × 885 мм",
-    "image": "assets/img/cards/florence/scene/tumba-1d-1y-pravaya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/tumba-1d-1y-pravaya.jpg?v=20261230zb",
     "url": "tovar-tumba-1d-1y-pravaya-florence.html"
   },
   "florence-stol-pismennyj-tumba": {
@@ -1378,7 +1378,7 @@ window.MROOM_PRODUCTS = {
     "price": 126630,
     "oldPrice": 140700,
     "dims": "700 × 780 × 1500 мм",
-    "image": "assets/img/cards/florence/scene/stol-pismennyj-tumba.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/stol-pismennyj-tumba.jpg?v=20261230zb",
     "url": "tovar-stol-pismennyj-tumba-florence.html"
   },
   "florence-stol-pismennyj-2y": {
@@ -1390,7 +1390,7 @@ window.MROOM_PRODUCTS = {
     "price": 81870,
     "oldPrice": 90969,
     "dims": "800 × 670 × 1220 мм",
-    "image": "assets/img/cards/florence/scene/stol-pismennyj-2y.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/stol-pismennyj-2y.jpg?v=20261230zb",
     "url": "tovar-stol-pismennyj-2y-florence.html"
   },
   "florence-konsol": {
@@ -1402,7 +1402,7 @@ window.MROOM_PRODUCTS = {
     "price": 61810,
     "oldPrice": 68676,
     "dims": "1250 × 460 × 780 мм",
-    "image": "assets/img/cards/florence/scene/konsol.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/konsol.jpg?v=20261230zb",
     "url": "tovar-konsol-florence.html"
   },
   "florence-zerkalo-spalnya": {
@@ -1414,7 +1414,7 @@ window.MROOM_PRODUCTS = {
     "price": 26450,
     "oldPrice": 29384,
     "dims": "1020 × 72 × 840 мм",
-    "image": "assets/img/cards/florence/scene/zerkalo-spalnya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/zerkalo-spalnya.jpg?v=20261230zb",
     "url": "tovar-zerkalo-spalnya-florence.html"
   },
   "florence-zerkalo-nastennoe": {
@@ -1426,7 +1426,7 @@ window.MROOM_PRODUCTS = {
     "price": 26350,
     "oldPrice": 29278,
     "dims": "1400 × 25 × 900 мм",
-    "image": "assets/img/cards/florence/scene/zerkalo-nastennoe.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/zerkalo-nastennoe.jpg?v=20261230zb",
     "url": "tovar-zerkalo-nastennoe-florence.html"
   },
   "florence-krovat-180-bez-iznozhya": {
@@ -1438,7 +1438,7 @@ window.MROOM_PRODUCTS = {
     "price": 125950,
     "oldPrice": 139948,
     "dims": "1940 × 2150 × 980 мм",
-    "image": "assets/img/cards/florence/scene/krovat-180-bez-iznozhya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/krovat-180-bez-iznozhya.jpg?v=20261230zb",
     "url": "tovar-krovat-180-bez-iznozhya-florence.html"
   },
   "florence-krovat-160-bez-iznozhya": {
@@ -1450,7 +1450,7 @@ window.MROOM_PRODUCTS = {
     "price": 117240,
     "oldPrice": 130262,
     "dims": "1740 × 2150 × 980 мм",
-    "image": "assets/img/cards/florence/scene/krovat-160-bez-iznozhya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/krovat-160-bez-iznozhya.jpg?v=20261230zb",
     "url": "tovar-krovat-160-bez-iznozhya-florence.html"
   },
   "florence-krovat-180": {
@@ -1462,7 +1462,7 @@ window.MROOM_PRODUCTS = {
     "price": 154920,
     "oldPrice": 172138,
     "dims": "1940 × 2150 × 980 мм",
-    "image": "assets/img/cards/florence/scene/krovat-180.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/krovat-180.jpg?v=20261230zb",
     "url": "tovar-krovat-180-florence.html"
   },
   "florence-krovat-160": {
@@ -1474,7 +1474,7 @@ window.MROOM_PRODUCTS = {
     "price": 143400,
     "oldPrice": 159329,
     "dims": "1740 × 2150 × 980 мм",
-    "image": "assets/img/cards/florence/scene/krovat-160.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/krovat-160.jpg?v=20261230zb",
     "url": "tovar-krovat-160-florence.html"
   },
   "florence-krovat-140-bez-iznozhya": {
@@ -1486,7 +1486,7 @@ window.MROOM_PRODUCTS = {
     "price": 111650,
     "oldPrice": 124060,
     "dims": "1540 × 2150 × 980 мм",
-    "image": "assets/img/cards/florence/scene/krovat-140-bez-iznozhya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/krovat-140-bez-iznozhya.jpg?v=20261230zb",
     "url": "tovar-krovat-140-bez-iznozhya-florence.html"
   },
   "florence-krovat-120-bez-iznozhya": {
@@ -1498,7 +1498,7 @@ window.MROOM_PRODUCTS = {
     "price": 93930,
     "oldPrice": 104370,
     "dims": "1340 × 2150 × 980 мм",
-    "image": "assets/img/cards/florence/scene/krovat-120-bez-iznozhya.jpg?v=20261230za",
+    "image": "assets/img/cards/florence/scene/krovat-120-bez-iznozhya.jpg?v=20261230zb",
     "url": "tovar-krovat-120-bez-iznozhya-florence.html"
   }
 };
