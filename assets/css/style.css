@@ -145,7 +145,7 @@ ul{margin:0;padding:0;list-style:none}
 .burger .ic{width:22px;height:22px}
 
 /* ---------- герой ---------- */
-.hero{position:relative;overflow:hidden;background:var(--ink);color:#F4ECE0}
+.hero{position:relative;overflow:hidden;background:var(--ink);color:#F4ECE0;margin:20px 20px 26px;border-radius:28px}
 .hero__media{position:absolute;inset:0}
 .hero__media img{width:100%;height:100%;object-fit:cover;opacity:.5}
 .hero__media::after{
@@ -162,6 +162,10 @@ ul{margin:0;padding:0;list-style:none}
 .hero__stat span{font-size:13px;color:#B9AB96}
 .hero__badge{
   position:absolute;right:26px;bottom:26px;display:none;
+}
+@media (max-width:760px){
+  .hero{margin:12px 12px 18px;border-radius:20px}
+  .hero__in{padding:64px 0 56px}
 }
 
 /* ---------- коллекции ---------- */
