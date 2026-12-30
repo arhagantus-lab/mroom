@@ -144,6 +144,18 @@ ul{margin:0;padding:0;list-style:none}
 /* снег (canvas на весь экран, не мешает кликам) */
 .snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
 
+/* снеговик, который время от времени выезжает снизу и машет рукой */
+.snowman{
+  position:fixed;right:16px;bottom:0;width:134px;pointer-events:none;z-index:62;
+  transform:translateY(112%);
+  transition:transform .75s cubic-bezier(.34,1.42,.5,1);
+  filter:drop-shadow(0 12px 24px rgba(0,0,0,.3));
+}
+.snowman.is-on{transform:translateY(0)}
+.snowman__art{display:block;width:100%;height:auto;overflow:visible}
+.snowman__arm{transform-box:view-box;transform-origin:142px 150px;animation:snowmanWave 1.35s ease-in-out infinite}
+@keyframes snowmanWave{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(24deg)}}
+
 /* праздничный ярлык в списке тегов */
 .tag--promo{display:inline-flex;align-items:center;gap:7px;border-color:transparent;color:#FBE8C2;background:linear-gradient(120deg,#1E4B32,#7E2A24)}
 .tag--promo .ic{width:15px;height:15px}
@@ -357,6 +369,7 @@ ul{margin:0;padding:0;list-style:none}
   .marquee{overflow-x:auto;scrollbar-width:none}
   .marquee::-webkit-scrollbar{display:none}
   .hero__media img{transition:none}
+  .snowman{display:none}
 }
 
 /* ---------- преимущества ---------- */
@@ -748,6 +761,7 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
   .promo__text{font-size:17px}
   .promo__cta{padding:9px 18px;font-size:14px}
   .promo__in{padding-bottom:18px;gap:12px}
+  .snowman{width:104px;right:8px}
   .topbar__in{justify-content:center}
   .topbar__list{display:none}
   .topbar a{white-space:nowrap}

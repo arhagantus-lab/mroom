@@ -638,6 +638,56 @@
     start();
   }
 
+  /* ------------------------------------------------ снеговик машет рукой */
+  var SNOWMAN_SVG =
+    '<svg class="snowman__art" viewBox="0 0 200 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+    '<defs>' +
+    '<radialGradient id="smBody" cx="42%" cy="30%" r="78%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe2f1"/></radialGradient>' +
+    '<linearGradient id="smHat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0564d"/><stop offset="1" stop-color="#bc2019"/></linearGradient>' +
+    '<linearGradient id="smNose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9b23c"/><stop offset="1" stop-color="#df7a14"/></linearGradient>' +
+    '<linearGradient id="smScarf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5483f"/><stop offset="1" stop-color="#bf211a"/></linearGradient>' +
+    '</defs>' +
+    '<ellipse cx="100" cy="258" rx="64" ry="9" fill="#0b0a09" opacity=".16"/>' +
+    '<circle cx="100" cy="196" r="60" fill="url(#smBody)" stroke="#a9c6dc" stroke-width="3"/>' +
+    '<g><path d="M58 152 L26 180" stroke="#7a4a24" stroke-width="7" stroke-linecap="round"/><circle cx="22" cy="184" r="13" fill="#bf211a"/></g>' +
+    '<circle cx="100" cy="100" r="49" fill="url(#smBody)" stroke="#a9c6dc" stroke-width="3"/>' +
+    '<circle cx="100" cy="176" r="5.5" fill="#bf211a"/><circle cx="100" cy="198" r="5.5" fill="#bf211a"/><circle cx="100" cy="220" r="5.5" fill="#bf211a"/>' +
+    '<ellipse cx="83" cy="99" rx="5.6" ry="7" fill="#2b2b34"/><ellipse cx="117" cy="99" rx="5.6" ry="7" fill="#2b2b34"/>' +
+    '<circle cx="84.6" cy="96" r="2" fill="#fff"/><circle cx="118.6" cy="96" r="2" fill="#fff"/>' +
+    '<path d="M100 107 L100 121 L135 113 Z" fill="url(#smNose)" stroke="#c96a12" stroke-width="2" stroke-linejoin="round"/>' +
+    '<path d="M79 127 Q100 145 121 127" stroke="#3a3a44" stroke-width="3.4" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="68" cy="115" rx="8.5" ry="6" fill="#f4a6a0" opacity=".5"/><ellipse cx="132" cy="115" rx="8.5" ry="6" fill="#f4a6a0" opacity=".5"/>' +
+    '<g>' +
+    '<path d="M53 138 Q100 164 147 138 Q150 150 145 160 Q100 186 55 160 Q50 150 53 138 Z" fill="url(#smScarf)"/>' +
+    '<path d="M66 145 Q100 164 134 145" stroke="#fff" stroke-width="5" fill="none" opacity=".85"/>' +
+    '<path d="M59 153 Q100 174 141 153" stroke="#fff" stroke-width="5" fill="none" opacity=".6"/>' +
+    '<path d="M138 156 Q160 178 154 204 L134 197 Q140 176 130 162 Z" fill="url(#smScarf)"/>' +
+    '<path d="M143 166 L146 198" stroke="#fff" stroke-width="4" opacity=".85"/><path d="M150 170 L152 200" stroke="#fff" stroke-width="4" opacity=".6"/>' +
+    '</g>' +
+    '<path d="M56 70 Q90 20 124 16 Q150 36 150 64 Z" fill="url(#smHat)"/>' +
+    '<path d="M50 64 Q100 78 150 64 Q152 76 150 82 Q100 96 50 82 Q48 76 50 64 Z" fill="#f4f6f8"/>' +
+    '<circle cx="124" cy="16" r="14" fill="#f4f6f8"/>' +
+    '<g class="snowman__arm"><path d="M142 150 L176 104" stroke="#7a4a24" stroke-width="7" stroke-linecap="round"/><circle cx="180" cy="98" r="13.5" fill="#bf211a"/><ellipse cx="176" cy="93" rx="5" ry="4" fill="#e0655c" opacity=".85"/></g>' +
+    '</svg>';
+
+  function initSnowman() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var el = document.createElement('div');
+    el.className = 'snowman';
+    el.setAttribute('aria-hidden', 'true');
+    el.innerHTML = SNOWMAN_SVG;
+    document.body.appendChild(el);
+    var hideTimer = null;
+    function pop() {
+      if (document.hidden) return;
+      el.classList.add('is-on');
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(function () { el.classList.remove('is-on'); }, 5600);
+    }
+    setTimeout(pop, 8000);
+    setInterval(function () { if (Math.random() < 0.85) pop(); }, 32000);
+  }
+
   /* -------------------------------------------------------------------- старт */
   function init() {
     renderCart();
@@ -648,6 +698,7 @@
     initReveal();
     initImageFallback();
     initSnow();
+    initSnowman();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
