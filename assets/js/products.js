@@ -10,7 +10,7 @@ window.MROOM_PRODUCTS = {
     "price": 113642,
     "oldPrice": null,
     "dims": "980 × 480 × 1380 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-bar.jpg",
+    "image": "assets/img/cards/bergen/scene/vitrina-bar.jpg?v=20261230w",
     "url": "tovar-vitrina-bar-bergen.html"
   },
   "bergen-vitrina-v-gostinuju": {
@@ -22,7 +22,7 @@ window.MROOM_PRODUCTS = {
     "price": 116439,
     "oldPrice": null,
     "dims": "1100 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-v-gostinuju.jpg",
+    "image": "assets/img/cards/bergen/scene/vitrina-v-gostinuju.jpg?v=20261230w",
     "url": "tovar-vitrina-v-gostinuju-bergen.html"
   },
   "bergen-vitrina-2d-uzkaya": {
@@ -34,7 +34,7 @@ window.MROOM_PRODUCTS = {
     "price": 99117,
     "oldPrice": null,
     "dims": "780 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-2d-uzkaya.jpg",
+    "image": "assets/img/cards/bergen/scene/vitrina-2d-uzkaya.jpg?v=20261230w",
     "url": "tovar-vitrina-2d-uzkaya-bergen.html"
   },
   "bergen-vitrina-1d": {
@@ -46,7 +46,7 @@ window.MROOM_PRODUCTS = {
     "price": 82758,
     "oldPrice": null,
     "dims": "610 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-1d.jpg",
+    "image": "assets/img/cards/bergen/scene/vitrina-1d.jpg?v=20261230w",
     "url": "tovar-vitrina-1d-bergen.html"
   },
   "bergen-zerkalo-krugloe": {
@@ -58,7 +58,7 @@ window.MROOM_PRODUCTS = {
     "price": 14113,
     "oldPrice": null,
     "dims": "Ø 850 мм",
-    "image": "assets/img/cards/bergen/scene/zerkalo-krugloe.jpg",
+    "image": "assets/img/cards/bergen/scene/zerkalo-krugloe.jpg?v=20261230w",
     "url": "tovar-zerkalo-krugloe-bergen.html"
   },
   "bergen-komod-bolshoj": {
@@ -70,7 +70,7 @@ window.MROOM_PRODUCTS = {
     "price": 105136,
     "oldPrice": null,
     "dims": "1100 × 525 × 1090 мм",
-    "image": "assets/img/cards/bergen/scene/komod-bolshoj.jpg",
+    "image": "assets/img/cards/bergen/scene/komod-bolshoj.jpg?v=20261230w",
     "url": "tovar-komod-bolshoj-bergen.html"
   },
   "bergen-komod-gostinuju": {
@@ -82,7 +82,7 @@ window.MROOM_PRODUCTS = {
     "price": 112589,
     "oldPrice": null,
     "dims": "1660 × 480 × 855 мм",
-    "image": "assets/img/cards/bergen/scene/komod-gostinuju.jpg",
+    "image": "assets/img/cards/bergen/scene/komod-gostinuju.jpg?v=20261230w",
     "url": "tovar-komod-gostinuju-bergen.html"
   },
   "bergen-komod-vysokij": {
@@ -94,7 +94,7 @@ window.MROOM_PRODUCTS = {
     "price": 98524,
     "oldPrice": null,
     "dims": "605 × 525 × 1435 мм",
-    "image": "assets/img/cards/bergen/scene/komod-vysokij.jpg",
+    "image": "assets/img/cards/bergen/scene/komod-vysokij.jpg?v=20261230w",
     "url": "tovar-komod-vysokij-bergen.html"
   },
   "bergen-komod-2d": {
@@ -106,7 +106,7 @@ window.MROOM_PRODUCTS = {
     "price": 90456,
     "oldPrice": null,
     "dims": "1140 × 480 × 1000 мм",
-    "image": "assets/img/cards/bergen/scene/komod-2d.jpg",
+    "image": "assets/img/cards/bergen/scene/komod-2d.jpg?v=20261230w",
     "url": "tovar-komod-2d-bergen.html"
   },
   "bergen-komod-3d": {
@@ -118,7 +118,7 @@ window.MROOM_PRODUCTS = {
     "price": 124640,
     "oldPrice": null,
     "dims": "1660 × 480 × 1000 мм",
-    "image": "assets/img/cards/bergen/scene/komod-3d.jpg",
+    "image": "assets/img/cards/bergen/scene/komod-3d.jpg?v=20261230w",
     "url": "tovar-komod-3d-bergen.html"
   },
   "bergen-konsol": {
@@ -130,7 +130,7 @@ window.MROOM_PRODUCTS = {
     "price": 35045,
     "oldPrice": null,
     "dims": "1130 × 420 × 780 мм",
-    "image": "assets/img/cards/bergen/scene/konsol.jpg",
+    "image": "assets/img/cards/bergen/scene/konsol.jpg?v=20261230w",
     "url": "tovar-konsol-bergen.html"
   },
   "bergen-krovat-1600": {
@@ -142,7 +142,7 @@ window.MROOM_PRODUCTS = {
     "price": 79348,
     "oldPrice": null,
     "dims": "1675 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-1600.jpg",
+    "image": "assets/img/cards/bergen/scene/krovat-1600.jpg?v=20261230w",
     "url": "tovar-krovat-1600-bergen.html"
   },
   "bergen-krovat-1800": {
@@ -154,7 +154,7 @@ window.MROOM_PRODUCTS = {
     "price": 77459,
     "oldPrice": null,
     "dims": "1875 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-1800.jpg",
+    "image": "assets/img/cards/bergen/scene/krovat-1800.jpg?v=20261230w",
     "url": "tovar-krovat-1800-bergen.html"
   },
   "bergen-krovat-soft-1600": {
@@ -166,7 +166,7 @@ window.MROOM_PRODUCTS = {
     "price": 90730,
     "oldPrice": null,
     "dims": "1675 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-soft-1600.jpg",
+    "image": "assets/img/cards/bergen/scene/krovat-soft-1600.jpg?v=20261230w",
     "url": "tovar-krovat-soft-1600-bergen.html"
   },
   "bergen-podstavka": {
@@ -178,7 +178,7 @@ window.MROOM_PRODUCTS = {
     "price": 12830,
     "oldPrice": null,
     "dims": "280 × 600 × 280 мм",
-    "image": "assets/img/cards/bergen/scene/podstavka.jpg",
+    "image": "assets/img/cards/bergen/scene/podstavka.jpg?v=20261230w",
     "url": "tovar-podstavka-bergen.html"
   },
   "bergen-stellazh": {
@@ -190,7 +190,7 @@ window.MROOM_PRODUCTS = {
     "price": 104891,
     "oldPrice": null,
     "dims": "1100 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/stellazh.jpg",
+    "image": "assets/img/cards/bergen/scene/stellazh.jpg?v=20261230w",
     "url": "tovar-stellazh-bergen.html"
   },
   "bergen-stol-bolshoj": {
@@ -202,7 +202,7 @@ window.MROOM_PRODUCTS = {
     "price": 103387,
     "oldPrice": null,
     "dims": "1600 × 600 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-bolshoj.jpg",
+    "image": "assets/img/cards/bergen/scene/stol-bolshoj.jpg?v=20261230w",
     "url": "tovar-stol-bolshoj-bergen.html"
   },
   "bergen-stol-malyj": {
@@ -214,7 +214,7 @@ window.MROOM_PRODUCTS = {
     "price": 68394,
     "oldPrice": null,
     "dims": "1200 × 600 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-malyj.jpg",
+    "image": "assets/img/cards/bergen/scene/stol-malyj.jpg?v=20261230w",
     "url": "tovar-stol-malyj-bergen.html"
   },
   "bergen-stol-odnotumbovyj": {
@@ -226,7 +226,7 @@ window.MROOM_PRODUCTS = {
     "price": 75151,
     "oldPrice": null,
     "dims": "1400 × 700 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-odnotumbovyj.jpg",
+    "image": "assets/img/cards/bergen/scene/stol-odnotumbovyj.jpg?v=20261230w",
     "url": "tovar-stol-odnotumbovyj-bergen.html"
   },
   "bergen-tumba-1y": {
@@ -238,7 +238,7 @@ window.MROOM_PRODUCTS = {
     "price": 28433,
     "oldPrice": null,
     "dims": "550 × 650 × 395 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-1y.jpg",
+    "image": "assets/img/cards/bergen/scene/tumba-1y.jpg?v=20261230w",
     "url": "tovar-tumba-1y-bergen.html"
   },
   "bergen-tumba-2y": {
@@ -250,7 +250,7 @@ window.MROOM_PRODUCTS = {
     "price": 38087,
     "oldPrice": null,
     "dims": "495 × 565 × 395 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-2y.jpg",
+    "image": "assets/img/cards/bergen/scene/tumba-2y.jpg?v=20261230w",
     "url": "tovar-tumba-2y-bergen.html"
   },
   "bergen-tumba-3y": {
@@ -262,7 +262,7 @@ window.MROOM_PRODUCTS = {
     "price": 51415,
     "oldPrice": null,
     "dims": "395 × 650 × 550 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-3y.jpg",
+    "image": "assets/img/cards/bergen/scene/tumba-3y.jpg?v=20261230w",
     "url": "tovar-tumba-3y-bergen.html"
   },
   "bergen-tumba-tv": {
@@ -274,7 +274,7 @@ window.MROOM_PRODUCTS = {
     "price": 67360,
     "oldPrice": null,
     "dims": "1660 × 480 × 565 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-tv.jpg",
+    "image": "assets/img/cards/bergen/scene/tumba-tv.jpg?v=20261230w",
     "url": "tovar-tumba-tv-bergen.html"
   },
   "bergen-shkaf-2d": {
@@ -286,7 +286,7 @@ window.MROOM_PRODUCTS = {
     "price": 162003,
     "oldPrice": null,
     "dims": "1100 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-2d.jpg",
+    "image": "assets/img/cards/bergen/scene/shkaf-2d.jpg?v=20261230w",
     "url": "tovar-shkaf-2d-bergen.html"
   },
   "bergen-shkaf-2d-yashiki": {
@@ -298,7 +298,7 @@ window.MROOM_PRODUCTS = {
     "price": 169938,
     "oldPrice": null,
     "dims": "1100 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-2d-yashiki.jpg",
+    "image": "assets/img/cards/bergen/scene/shkaf-2d-yashiki.jpg?v=20261230w",
     "url": "tovar-shkaf-2d-yashiki-bergen.html"
   },
   "bergen-shkaf-3d": {
@@ -310,7 +310,7 @@ window.MROOM_PRODUCTS = {
     "price": 228655,
     "oldPrice": null,
     "dims": "1590 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-3d.jpg",
+    "image": "assets/img/cards/bergen/scene/shkaf-3d.jpg?v=20261230w",
     "url": "tovar-shkaf-3d-bergen.html"
   },
   "bergen-shkaf-4d-yashiki": {
@@ -322,7 +322,7 @@ window.MROOM_PRODUCTS = {
     "price": 317394,
     "oldPrice": null,
     "dims": "2075 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-4d-yashiki.jpg",
+    "image": "assets/img/cards/bergen/scene/shkaf-4d-yashiki.jpg?v=20261230w",
     "url": "tovar-shkaf-4d-yashiki-bergen.html"
   },
   "sylvia-774": {
@@ -334,7 +334,7 @@ window.MROOM_PRODUCTS = {
     "price": 90821,
     "oldPrice": null,
     "dims": "1400 × 500 × 890 мм",
-    "image": "assets/img/sylvia-komod.jpg",
+    "image": "assets/img/sylvia-komod.jpg?v=20261230w",
     "url": "tovar-komod-sylvia-774.html"
   },
   "sylvia-812": {
@@ -346,7 +346,7 @@ window.MROOM_PRODUCTS = {
     "price": 118212,
     "oldPrice": null,
     "dims": "1780 × 2160 × 1180 мм",
-    "image": "assets/img/sylvia-krovat.jpg",
+    "image": "assets/img/sylvia-krovat.jpg?v=20261230w",
     "url": "tovar-krovat-sylvia-812.html"
   },
   "sylvia-830": {
@@ -358,7 +358,7 @@ window.MROOM_PRODUCTS = {
     "price": 105792,
     "oldPrice": null,
     "dims": "1800 × 600 × 2200 мм",
-    "image": "assets/img/sylvia-shkaf.jpg",
+    "image": "assets/img/sylvia-shkaf.jpg?v=20261230w",
     "url": "tovar-shkaf-sylvia-830.html"
   },
   "sylvia-803": {
@@ -370,7 +370,7 @@ window.MROOM_PRODUCTS = {
     "price": 38812,
     "oldPrice": null,
     "dims": "480 × 400 × 560 мм",
-    "image": "assets/img/sylvia-tumba.jpg",
+    "image": "assets/img/sylvia-tumba.jpg?v=20261230w",
     "url": "tovar-tumba-sylvia-803.html"
   }
 };
