@@ -470,7 +470,7 @@
       var groups = $$('.marquee__group', track);
       if (!groups.length) return;
       var first = groups[0];
-      var cards = $$('.p-card', first);
+      var cards = Array.prototype.slice.call(first.children);
       if (cards.length < 2) return;
       /* перемешиваем — при каждом заходе порядок свой */
       for (var i = cards.length - 1; i > 0; i--) {

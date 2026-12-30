@@ -367,6 +367,16 @@ ul{margin:0;padding:0;list-style:none}
 .review__ava{width:42px;height:42px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:var(--brass-d)}
 .review__who b{display:block;font-size:15px}
 .review__who span{font-size:13px;color:var(--soft)}
+/* отзывы бегущей строкой (главная) */
+.reviews-marquee{margin-top:4px}
+.reviews-marquee::before{background:linear-gradient(90deg,var(--paper) 0%,rgba(251,248,243,0) 100%)}
+.reviews-marquee::after{background:linear-gradient(270deg,var(--paper) 0%,rgba(251,248,243,0) 100%)}
+.reviews-marquee .marquee__group .review{width:360px;flex:0 0 auto}
+.reviews-marquee .marquee__track{animation-duration:150s}
+@media (max-width:760px){
+  .reviews-marquee .marquee__group .review{width:286px}
+  .reviews-marquee .marquee__track{animation-duration:118s}
+}
 
 /* ---------- форма ---------- */
 .form{display:grid;gap:16px}
