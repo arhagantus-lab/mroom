@@ -105,6 +105,9 @@ ul{margin:0;padding:0;list-style:none}
 .topbar__list li{display:flex;align-items:center;gap:8px}
 .topbar__list .ic{width:15px;height:15px;color:var(--brass-l)}
 .topbar a:hover{color:#fff}
+.topbar__contacts{display:flex;align-items:center;gap:20px;flex:0 0 auto;white-space:nowrap}
+.topbar__mail{display:inline-flex;align-items:center;gap:7px}
+.topbar__mail .ic{width:15px;height:15px;color:var(--brass-l)}
 
 /* ---------- шапка ---------- */
 .header{position:sticky;top:0;z-index:80;background:rgba(251,248,243,.97);border-bottom:1px solid var(--line)}
@@ -131,6 +134,10 @@ ul{margin:0;padding:0;list-style:none}
 .header__actions{display:flex;align-items:center;gap:12px;flex:0 0 auto}
 .header__phone{display:flex;flex-direction:column;line-height:1.15;font-weight:600;font-size:15px}
 .header__phone span{font-size:11.5px;font-weight:400;color:var(--soft);letter-spacing:.02em}
+.header__contacts{display:flex;flex-direction:column;align-items:flex-end;line-height:1.35;text-align:right}
+.header__email{font-size:12.5px;color:var(--muted);margin-top:2px}
+.header__email:hover{color:var(--brass-d)}
+.header__addr{font-size:11px;color:var(--soft);max-width:250px;margin-top:1px}
 .cart-btn{
   position:relative;display:inline-flex;align-items:center;gap:9px;
   padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;
@@ -654,7 +661,7 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
   .banner{grid-template-columns:1fr;padding:40px}
   .consult{grid-template-columns:1fr;padding:30px}
   .split{grid-template-columns:1fr;gap:32px}
-  .header__phone{display:none}
+  .header__contacts{display:none}
 }
 @media (max-width:980px){
   .topbar__list li:nth-child(n+3){display:none}
@@ -671,6 +678,7 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
   .nav a{padding:16px 18px;font-size:18px;border-bottom:1px solid var(--line);border-radius:0}
   .burger{display:grid;margin-left:auto;z-index:96}
   .header__in{gap:14px}
+  .header__addr{display:none}
   .specs{grid-template-columns:1fr;gap:0}
   .cart-btn span.cart-btn__label{display:none}
 }
@@ -685,6 +693,7 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
   .topbar__in{justify-content:center}
   .topbar__list{display:none}
   .topbar a{white-space:nowrap}
+  .topbar__mail{display:none}
   .gallery-real{grid-template-columns:repeat(2,1fr);gap:10px}
   .gallery-real .gallery-real__wide{grid-column:span 2}
   .mapbox--photo .mapbox__pin{left:12px;right:12px;bottom:12px;max-width:none}
