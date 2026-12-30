@@ -13,6 +13,11 @@
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
+  /* Цели Яндекс.Метрики (счётчик 116450620). */
+  function goal(name, params) {
+    try { if (typeof window.ym === 'function') window.ym(116450620, 'reachGoal', name, params || {}); } catch (e) {}
+  }
+
   function money(n) {
     return Number(n).toLocaleString('ru-RU') + ' ₽';
   }
@@ -300,6 +305,7 @@
         finish: add.getAttribute('data-finish') || null,
         finishKey: add.getAttribute('data-finish-key') || ''
       });
+      goal('add_to_cart', { id: add.getAttribute('data-id') });
       openCart();
       return;
     }
@@ -316,9 +322,15 @@
 
     if (e.target.closest('#cartBtn')) { renderCart(); openCart(); return; }
     if (e.target.closest('#cartClose') || e.target.closest('#cartOverlay')) { closeCart(); return; }
-    if (e.target.closest('#toCheckout')) { checkoutMode = true; renderCart(); recalcCheckout(); return; }
+    if (e.target.closest('#toCheckout')) { goal('begin_checkout'); checkoutMode = true; renderCart(); recalcCheckout(); return; }
     if (e.target.closest('#coBack')) { checkoutMode = false; renderCart(); return; }
-    if (e.target.closest('#coSubmit')) { submitOrder(); return; }
+    if (e.target.closest('#coSubmit')) { goal('purchase'); submitOrder(); return; }
+
+    /* клик по телефону/почте — цель для Метрики */
+    var tel = e.target.closest('a[href^="tel:"]');
+    if (tel) { goal('phone_click'); return; }
+    var mail = e.target.closest('a[href^="mailto:"]');
+    if (mail) { goal('email_click'); return; }
 
     /* аккордеон */
     var accBtn = e.target.closest('.acc__btn');
@@ -463,6 +475,7 @@
         if (!okName || !okPhone) return;
         $('.form__ok', form).classList.add('is-on');
         form.reset();
+        goal('form_submit');
         toast('Заявка отправлена — перезвоним в течение дня');
       });
     });
