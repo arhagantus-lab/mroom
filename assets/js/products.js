@@ -10,7 +10,7 @@ window.MROOM_PRODUCTS = {
     "price": 113642,
     "oldPrice": null,
     "dims": "980 × 480 × 1380 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-bar.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/vitrina-bar.jpg?v=20261230x",
     "url": "tovar-vitrina-bar-bergen.html"
   },
   "bergen-vitrina-v-gostinuju": {
@@ -22,7 +22,7 @@ window.MROOM_PRODUCTS = {
     "price": 116439,
     "oldPrice": null,
     "dims": "1100 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-v-gostinuju.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/vitrina-v-gostinuju.jpg?v=20261230x",
     "url": "tovar-vitrina-v-gostinuju-bergen.html"
   },
   "bergen-vitrina-2d-uzkaya": {
@@ -34,7 +34,7 @@ window.MROOM_PRODUCTS = {
     "price": 99117,
     "oldPrice": null,
     "dims": "780 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-2d-uzkaya.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/vitrina-2d-uzkaya.jpg?v=20261230x",
     "url": "tovar-vitrina-2d-uzkaya-bergen.html"
   },
   "bergen-vitrina-1d": {
@@ -46,7 +46,7 @@ window.MROOM_PRODUCTS = {
     "price": 82758,
     "oldPrice": null,
     "dims": "610 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/vitrina-1d.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/vitrina-1d.jpg?v=20261230x",
     "url": "tovar-vitrina-1d-bergen.html"
   },
   "bergen-zerkalo-krugloe": {
@@ -58,7 +58,7 @@ window.MROOM_PRODUCTS = {
     "price": 14113,
     "oldPrice": null,
     "dims": "Ø 850 мм",
-    "image": "assets/img/cards/bergen/scene/zerkalo-krugloe.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/zerkalo-krugloe.jpg?v=20261230x",
     "url": "tovar-zerkalo-krugloe-bergen.html"
   },
   "bergen-komod-bolshoj": {
@@ -70,7 +70,7 @@ window.MROOM_PRODUCTS = {
     "price": 105136,
     "oldPrice": null,
     "dims": "1100 × 525 × 1090 мм",
-    "image": "assets/img/cards/bergen/scene/komod-bolshoj.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/komod-bolshoj.jpg?v=20261230x",
     "url": "tovar-komod-bolshoj-bergen.html"
   },
   "bergen-komod-gostinuju": {
@@ -82,7 +82,7 @@ window.MROOM_PRODUCTS = {
     "price": 112589,
     "oldPrice": null,
     "dims": "1660 × 480 × 855 мм",
-    "image": "assets/img/cards/bergen/scene/komod-gostinuju.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/komod-gostinuju.jpg?v=20261230x",
     "url": "tovar-komod-gostinuju-bergen.html"
   },
   "bergen-komod-vysokij": {
@@ -94,7 +94,7 @@ window.MROOM_PRODUCTS = {
     "price": 98524,
     "oldPrice": null,
     "dims": "605 × 525 × 1435 мм",
-    "image": "assets/img/cards/bergen/scene/komod-vysokij.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/komod-vysokij.jpg?v=20261230x",
     "url": "tovar-komod-vysokij-bergen.html"
   },
   "bergen-komod-2d": {
@@ -106,7 +106,7 @@ window.MROOM_PRODUCTS = {
     "price": 90456,
     "oldPrice": null,
     "dims": "1140 × 480 × 1000 мм",
-    "image": "assets/img/cards/bergen/scene/komod-2d.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/komod-2d.jpg?v=20261230x",
     "url": "tovar-komod-2d-bergen.html"
   },
   "bergen-komod-3d": {
@@ -118,7 +118,7 @@ window.MROOM_PRODUCTS = {
     "price": 124640,
     "oldPrice": null,
     "dims": "1660 × 480 × 1000 мм",
-    "image": "assets/img/cards/bergen/scene/komod-3d.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/komod-3d.jpg?v=20261230x",
     "url": "tovar-komod-3d-bergen.html"
   },
   "bergen-konsol": {
@@ -130,7 +130,7 @@ window.MROOM_PRODUCTS = {
     "price": 35045,
     "oldPrice": null,
     "dims": "1130 × 420 × 780 мм",
-    "image": "assets/img/cards/bergen/scene/konsol.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/konsol.jpg?v=20261230x",
     "url": "tovar-konsol-bergen.html"
   },
   "bergen-krovat-1600": {
@@ -142,7 +142,7 @@ window.MROOM_PRODUCTS = {
     "price": 79348,
     "oldPrice": null,
     "dims": "1675 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-1600.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/krovat-1600.jpg?v=20261230x",
     "url": "tovar-krovat-1600-bergen.html"
   },
   "bergen-krovat-1800": {
@@ -154,7 +154,7 @@ window.MROOM_PRODUCTS = {
     "price": 77459,
     "oldPrice": null,
     "dims": "1875 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-1800.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/krovat-1800.jpg?v=20261230x",
     "url": "tovar-krovat-1800-bergen.html"
   },
   "bergen-krovat-soft-1600": {
@@ -166,7 +166,7 @@ window.MROOM_PRODUCTS = {
     "price": 90730,
     "oldPrice": null,
     "dims": "1675 × 2075 × 1200 мм",
-    "image": "assets/img/cards/bergen/scene/krovat-soft-1600.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/krovat-soft-1600.jpg?v=20261230x",
     "url": "tovar-krovat-soft-1600-bergen.html"
   },
   "bergen-podstavka": {
@@ -178,7 +178,7 @@ window.MROOM_PRODUCTS = {
     "price": 12830,
     "oldPrice": null,
     "dims": "280 × 600 × 280 мм",
-    "image": "assets/img/cards/bergen/scene/podstavka.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/podstavka.jpg?v=20261230x",
     "url": "tovar-podstavka-bergen.html"
   },
   "bergen-stellazh": {
@@ -190,7 +190,7 @@ window.MROOM_PRODUCTS = {
     "price": 104891,
     "oldPrice": null,
     "dims": "1100 × 480 × 2100 мм",
-    "image": "assets/img/cards/bergen/scene/stellazh.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/stellazh.jpg?v=20261230x",
     "url": "tovar-stellazh-bergen.html"
   },
   "bergen-stol-bolshoj": {
@@ -202,7 +202,7 @@ window.MROOM_PRODUCTS = {
     "price": 103387,
     "oldPrice": null,
     "dims": "1600 × 600 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-bolshoj.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/stol-bolshoj.jpg?v=20261230x",
     "url": "tovar-stol-bolshoj-bergen.html"
   },
   "bergen-stol-malyj": {
@@ -214,7 +214,7 @@ window.MROOM_PRODUCTS = {
     "price": 68394,
     "oldPrice": null,
     "dims": "1200 × 600 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-malyj.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/stol-malyj.jpg?v=20261230x",
     "url": "tovar-stol-malyj-bergen.html"
   },
   "bergen-stol-odnotumbovyj": {
@@ -226,7 +226,7 @@ window.MROOM_PRODUCTS = {
     "price": 75151,
     "oldPrice": null,
     "dims": "1400 × 700 × 750 мм",
-    "image": "assets/img/cards/bergen/scene/stol-odnotumbovyj.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/stol-odnotumbovyj.jpg?v=20261230x",
     "url": "tovar-stol-odnotumbovyj-bergen.html"
   },
   "bergen-tumba-1y": {
@@ -238,7 +238,7 @@ window.MROOM_PRODUCTS = {
     "price": 28433,
     "oldPrice": null,
     "dims": "550 × 650 × 395 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-1y.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/tumba-1y.jpg?v=20261230x",
     "url": "tovar-tumba-1y-bergen.html"
   },
   "bergen-tumba-2y": {
@@ -250,7 +250,7 @@ window.MROOM_PRODUCTS = {
     "price": 38087,
     "oldPrice": null,
     "dims": "495 × 565 × 395 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-2y.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/tumba-2y.jpg?v=20261230x",
     "url": "tovar-tumba-2y-bergen.html"
   },
   "bergen-tumba-3y": {
@@ -262,7 +262,7 @@ window.MROOM_PRODUCTS = {
     "price": 51415,
     "oldPrice": null,
     "dims": "395 × 650 × 550 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-3y.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/tumba-3y.jpg?v=20261230x",
     "url": "tovar-tumba-3y-bergen.html"
   },
   "bergen-tumba-tv": {
@@ -274,7 +274,7 @@ window.MROOM_PRODUCTS = {
     "price": 67360,
     "oldPrice": null,
     "dims": "1660 × 480 × 565 мм",
-    "image": "assets/img/cards/bergen/scene/tumba-tv.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/tumba-tv.jpg?v=20261230x",
     "url": "tovar-tumba-tv-bergen.html"
   },
   "bergen-shkaf-2d": {
@@ -286,7 +286,7 @@ window.MROOM_PRODUCTS = {
     "price": 162003,
     "oldPrice": null,
     "dims": "1100 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-2d.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/shkaf-2d.jpg?v=20261230x",
     "url": "tovar-shkaf-2d-bergen.html"
   },
   "bergen-shkaf-2d-yashiki": {
@@ -298,7 +298,7 @@ window.MROOM_PRODUCTS = {
     "price": 169938,
     "oldPrice": null,
     "dims": "1100 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-2d-yashiki.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/shkaf-2d-yashiki.jpg?v=20261230x",
     "url": "tovar-shkaf-2d-yashiki-bergen.html"
   },
   "bergen-shkaf-3d": {
@@ -310,7 +310,7 @@ window.MROOM_PRODUCTS = {
     "price": 228655,
     "oldPrice": null,
     "dims": "1590 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-3d.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/shkaf-3d.jpg?v=20261230x",
     "url": "tovar-shkaf-3d-bergen.html"
   },
   "bergen-shkaf-4d-yashiki": {
@@ -322,55 +322,391 @@ window.MROOM_PRODUCTS = {
     "price": 317394,
     "oldPrice": null,
     "dims": "2075 × 625 × 2275 мм",
-    "image": "assets/img/cards/bergen/scene/shkaf-4d-yashiki.jpg?v=20261230w",
+    "image": "assets/img/cards/bergen/scene/shkaf-4d-yashiki.jpg?v=20261230x",
     "url": "tovar-shkaf-4d-yashiki-bergen.html"
   },
-  "sylvia-774": {
-    "id": "sylvia-774",
-    "title": "Комод «Сильвия»",
-    "art": "774",
+  "sylvia-komod-4y": {
+    "id": "sylvia-komod-4y",
+    "title": "Комод «Сильвия», 4 ящика",
+    "art": "138-26 c2 B",
     "collection": "Сильвия",
-    "color": "Молочный дуб",
+    "color": "Белый ясень",
     "price": 90821,
     "oldPrice": null,
-    "dims": "1400 × 500 × 890 мм",
-    "image": "assets/img/sylvia-komod.jpg?v=20261230w",
-    "url": "tovar-komod-sylvia-774.html"
+    "dims": "1085 × 483 × 1070 мм",
+    "image": "assets/img/fin/komod-4y-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-komod-4y-sylvia.html"
   },
-  "sylvia-812": {
-    "id": "sylvia-812",
-    "title": "Кровать «Сильвия» 160 × 200",
-    "art": "812",
+  "sylvia-komod-2d": {
+    "id": "sylvia-komod-2d",
+    "title": "Комод «Сильвия» двухдверный",
+    "art": "МКС 138-38",
     "collection": "Сильвия",
-    "color": "Молочный дуб / лён",
-    "price": 118212,
+    "color": "Белый ясень",
+    "price": 76960,
     "oldPrice": null,
-    "dims": "1780 × 2160 × 1180 мм",
-    "image": "assets/img/sylvia-krovat.jpg?v=20261230w",
-    "url": "tovar-krovat-sylvia-812.html"
+    "dims": "1084 × 483 × 890 мм",
+    "image": "assets/img/fin/komod-2d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-komod-2d-sylvia.html"
   },
-  "sylvia-830": {
-    "id": "sylvia-830",
-    "title": "Шкаф «Сильвия»",
-    "art": "830",
+  "sylvia-komod-2d-4y": {
+    "id": "sylvia-komod-2d-4y",
+    "title": "Комод «Сильвия» двухдверный с ящиками",
+    "art": "МКС138-34",
     "collection": "Сильвия",
-    "color": "Молочный дуб",
-    "price": 105792,
+    "color": "Белый ясень",
+    "price": 99028,
     "oldPrice": null,
-    "dims": "1800 × 600 × 2200 мм",
-    "image": "assets/img/sylvia-shkaf.jpg?v=20261230w",
-    "url": "tovar-shkaf-sylvia-830.html"
+    "dims": "1534 × 483 × 890 мм",
+    "image": "assets/img/fin/komod-2d-4y-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-komod-2d-4y-sylvia.html"
   },
-  "sylvia-803": {
-    "id": "sylvia-803",
+  "sylvia-komod-3d": {
+    "id": "sylvia-komod-3d",
+    "title": "Комод «Сильвия» трёхдверный",
+    "art": "МКС138-36",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 89823,
+    "oldPrice": null,
+    "dims": "1534 × 483 × 890 мм",
+    "image": "assets/img/fin/komod-3d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-komod-3d-sylvia.html"
+  },
+  "sylvia-komod-vysokij": {
+    "id": "sylvia-komod-vysokij",
+    "title": "Комод «Сильвия» высокий",
+    "art": "138-28 c2 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 85609,
+    "oldPrice": null,
+    "dims": "634 × 483 × 1325 мм",
+    "image": "assets/img/fin/komod-vysokij-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-komod-vysokij-sylvia.html"
+  },
+  "sylvia-komod-glubokij": {
+    "id": "sylvia-komod-glubokij",
+    "title": "Комод «Сильвия» глубокий",
+    "art": "138-26 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 96921,
+    "oldPrice": null,
+    "dims": "1085 × 620 × 1070 мм",
+    "image": "assets/img/fin/komod-glubokij-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-komod-glubokij-sylvia.html"
+  },
+  "sylvia-tumba-2y": {
+    "id": "sylvia-tumba-2y",
     "title": "Тумба прикроватная «Сильвия»",
-    "art": "803",
+    "art": "138-23 B",
     "collection": "Сильвия",
-    "color": "Молочный дуб",
+    "color": "Белый ясень",
     "price": 38812,
     "oldPrice": null,
-    "dims": "480 × 400 × 560 мм",
-    "image": "assets/img/sylvia-tumba.jpg?v=20261230w",
-    "url": "tovar-tumba-sylvia-803.html"
+    "dims": "634 × 450 × 630 мм",
+    "image": "assets/img/fin/tumba-2y-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-tumba-2y-sylvia.html"
+  },
+  "sylvia-tumba-3y": {
+    "id": "sylvia-tumba-3y",
+    "title": "Тумба прикроватная «Сильвия», 3 ящика",
+    "art": "138-25 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 48017,
+    "oldPrice": null,
+    "dims": "634 × 450 × 670 мм",
+    "image": "assets/img/fin/tumba-3y-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-tumba-3y-sylvia.html"
+  },
+  "sylvia-tumba-tv": {
+    "id": "sylvia-tumba-tv",
+    "title": "Тумба ТВ «Сильвия»",
+    "art": "МКС110-29 с2",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 58219,
+    "oldPrice": null,
+    "dims": "1534 × 483 × 710 мм",
+    "image": "assets/img/fin/tumba-tv-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-tumba-tv-sylvia.html"
+  },
+  "sylvia-tumba-tv-bolshaya": {
+    "id": "sylvia-tumba-tv-bolshaya",
+    "title": "Тумба ТВ «Сильвия» большая",
+    "art": "МКС110-28 с2",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 73522,
+    "oldPrice": null,
+    "dims": "1534 × 483 × 710 мм",
+    "image": "assets/img/fin/tumba-tv-bolshaya-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-tumba-tv-bolshaya-sylvia.html"
+  },
+  "sylvia-tumba-shirokaya": {
+    "id": "sylvia-tumba-shirokaya",
+    "title": "Тумба «Сильвия» широкая",
+    "art": "МКС 110-36",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 80730,
+    "oldPrice": null,
+    "dims": "1984 × 483 × 620 мм",
+    "image": "assets/img/fin/tumba-shirokaya-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-tumba-shirokaya-sylvia.html"
+  },
+  "sylvia-shkaf-2d": {
+    "id": "sylvia-shkaf-2d",
+    "title": "Шкаф «Сильвия» двухдверный",
+    "art": "168-72 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 92595,
+    "oldPrice": null,
+    "dims": "1015 × 535 × 2289 мм",
+    "image": "assets/img/fin/shkaf-2d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-shkaf-2d-sylvia.html"
+  },
+  "sylvia-shkaf-2d-5y": {
+    "id": "sylvia-shkaf-2d-5y",
+    "title": "Шкаф «Сильвия» с ящиками и нишей",
+    "art": "168-91 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 105792,
+    "oldPrice": null,
+    "dims": "514 × 633 × 2355 мм",
+    "image": "assets/img/fin/shkaf-2d-5y-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-shkaf-2d-5y-sylvia.html"
+  },
+  "sylvia-shkaf-2d-zerkala": {
+    "id": "sylvia-shkaf-2d-zerkala",
+    "title": "Шкаф «Сильвия» с зеркалами",
+    "art": "168-72 c1 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 97253,
+    "oldPrice": null,
+    "dims": "896 × 600 × 2289 мм",
+    "image": "assets/img/fin/shkaf-2d-zerkala-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-shkaf-2d-zerkala-sylvia.html"
+  },
+  "sylvia-shkaf-3d": {
+    "id": "sylvia-shkaf-3d",
+    "title": "Шкаф «Сильвия» трёхдверный",
+    "art": "168-60 c1 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 141310,
+    "oldPrice": null,
+    "dims": "1463 × 600 × 2289 мм",
+    "image": "assets/img/fin/shkaf-3d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-shkaf-3d-sylvia.html"
+  },
+  "sylvia-shkaf-4d-zerkala": {
+    "id": "sylvia-shkaf-4d-zerkala",
+    "title": "Шкаф «Сильвия» четырёхдверный с зеркалами",
+    "art": "168-61 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 209810,
+    "oldPrice": null,
+    "dims": "2035 × 600 × 2289 мм",
+    "image": "assets/img/fin/shkaf-4d-zerkala-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-shkaf-4d-zerkala-sylvia.html"
+  },
+  "sylvia-shkaf-knig-2d": {
+    "id": "sylvia-shkaf-knig-2d",
+    "title": "Шкаф для книг «Сильвия»",
+    "art": "МКС168-89",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 88648,
+    "oldPrice": null,
+    "dims": "900 × 371 × 2284 мм",
+    "image": "assets/img/fin/shkaf-knig-2d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-shkaf-knig-2d-sylvia.html"
+  },
+  "sylvia-stol-1900": {
+    "id": "sylvia-stol-1900",
+    "title": "Стол обеденный «Сильвия» 1900 мм",
+    "art": "МКС19-814",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 52563,
+    "oldPrice": null,
+    "dims": "1500/1900 × 800 × 760 мм",
+    "image": "assets/img/fin/stol-1900-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-stol-1900-sylvia.html"
+  },
+  "sylvia-stol-2100": {
+    "id": "sylvia-stol-2100",
+    "title": "Стол обеденный «Сильвия» 2100 мм",
+    "art": "МКС19-1000",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 65293,
+    "oldPrice": null,
+    "dims": "1700/2100 × 845 × 775 мм",
+    "image": "assets/img/fin/stol-2100-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-stol-2100-sylvia.html"
+  },
+  "sylvia-stol-chajnyj": {
+    "id": "sylvia-stol-chajnyj",
+    "title": "Стол чайный «Сильвия»",
+    "art": "МКС19-999",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 46907,
+    "oldPrice": null,
+    "dims": "600 × 600 × 755 мм",
+    "image": "assets/img/fin/stol-chajnyj-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-stol-chajnyj-sylvia.html"
+  },
+  "sylvia-stol-zhurnalnyj": {
+    "id": "sylvia-stol-zhurnalnyj",
+    "title": "Стол журнальный «Сильвия»",
+    "art": "МКС19-767.5",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 32602,
+    "oldPrice": null,
+    "dims": "900 × 560 × 555 мм",
+    "image": "assets/img/fin/stol-zhurnalnyj-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-stol-zhurnalnyj-sylvia.html"
+  },
+  "sylvia-stol-tualetnyj": {
+    "id": "sylvia-stol-tualetnyj",
+    "title": "Стол туалетный «Сильвия»",
+    "art": "19-1381 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 65316,
+    "oldPrice": null,
+    "dims": "1350 × 400 × 780 мм",
+    "image": "assets/img/fin/stol-tualetnyj-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-stol-tualetnyj-sylvia.html"
+  },
+  "sylvia-vitrina-posuda-2d": {
+    "id": "sylvia-vitrina-posuda-2d",
+    "title": "Витрина «Сильвия» для посуды",
+    "art": "МКС168-58",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 151458,
+    "oldPrice": null,
+    "dims": "1110 × 479 × 2320 мм",
+    "image": "assets/img/fin/vitrina-posuda-2d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-vitrina-posuda-2d-sylvia.html"
+  },
+  "sylvia-vitrina-posuda-1d": {
+    "id": "sylvia-vitrina-posuda-1d",
+    "title": "Витрина «Сильвия» однодверная",
+    "art": "МКС164-49",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 101267,
+    "oldPrice": null,
+    "dims": "660 × 479 × 2320 мм",
+    "image": "assets/img/fin/vitrina-posuda-1d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-vitrina-posuda-1d-sylvia.html"
+  },
+  "sylvia-vitrina-knigi-2d": {
+    "id": "sylvia-vitrina-knigi-2d",
+    "title": "Витрина «Сильвия» для книг",
+    "art": "МКС168-58 с2",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 121006,
+    "oldPrice": null,
+    "dims": "1110 × 479 × 2320 мм",
+    "image": "assets/img/fin/vitrina-knigi-2d-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-vitrina-knigi-2d-sylvia.html"
+  },
+  "sylvia-krovat-160": {
+    "id": "sylvia-krovat-160",
+    "title": "Кровать «Сильвия» 160 × 200",
+    "art": "КР-7 160 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 118212,
+    "oldPrice": null,
+    "dims": "1693 × 2119 × 1180 мм",
+    "image": "assets/img/fin/krovat-160-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-krovat-160-sylvia.html"
+  },
+  "sylvia-krovat-180": {
+    "id": "sylvia-krovat-180",
+    "title": "Кровать «Сильвия» 180 × 200",
+    "art": "КР-7 180 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 120763,
+    "oldPrice": null,
+    "dims": "1893 × 2119 × 1180 мм",
+    "image": "assets/img/fin/krovat-180-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-krovat-180-sylvia.html"
+  },
+  "sylvia-zerkalo": {
+    "id": "sylvia-zerkalo",
+    "title": "Зеркало «Сильвия»",
+    "art": "МКС19-1308 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 15525,
+    "oldPrice": null,
+    "dims": "520 × 21 × 1268 мм",
+    "image": "assets/img/fin/zerkalo-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-zerkalo-sylvia.html"
+  },
+  "sylvia-zerkalo-vysokoe": {
+    "id": "sylvia-zerkalo-vysokoe",
+    "title": "Зеркало «Сильвия» высокое",
+    "art": "МКС19-1394 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 25950,
+    "oldPrice": null,
+    "dims": "720 × 21 × 2284 мм",
+    "image": "assets/img/fin/zerkalo-vysokoe-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-zerkalo-vysokoe-sylvia.html"
+  },
+  "sylvia-zerkalo-1300": {
+    "id": "sylvia-zerkalo-1300",
+    "title": "Зеркало настенное «Сильвия» 1300 мм",
+    "art": "19-998/1 B",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 28278,
+    "oldPrice": null,
+    "dims": "1300 × 67 × 956 мм",
+    "image": "assets/img/fin/zerkalo-1300-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-zerkalo-1300-sylvia.html"
+  },
+  "sylvia-vinoteka": {
+    "id": "sylvia-vinoteka",
+    "title": "Винотека «Сильвия»",
+    "art": "МКС110-32",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 187630,
+    "oldPrice": null,
+    "dims": "1400 × 400 × 1200 мм",
+    "image": "assets/img/fin/vinoteka-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-vinoteka-sylvia.html"
+  },
+  "sylvia-sekciya-bar": {
+    "id": "sylvia-sekciya-bar",
+    "title": "Секция с баром «Сильвия»",
+    "art": "МКС 110-37",
+    "collection": "Сильвия",
+    "color": "Белый ясень",
+    "price": 99804,
+    "oldPrice": null,
+    "dims": "1084 × 483 × 1611 мм",
+    "image": "assets/img/fin/sekciya-bar-sylvia__bianco.jpg?v=20261230x",
+    "url": "tovar-sekciya-bar-sylvia.html"
   }
 };
