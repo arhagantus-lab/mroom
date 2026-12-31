@@ -802,6 +802,17 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
 .post-card p{margin:0;color:var(--muted);line-height:1.6;font-size:15px}
 .post-card__more{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--brass-d)}
 .post-card__more .ic{width:15px;height:15px}
+.district-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.district-link{
+  display:flex;align-items:center;gap:12px;padding:15px 18px;
+  border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;
+  text-decoration:none;color:var(--ink-2);font-weight:600;font-size:15.5px;
+  transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.district-link:hover{border-color:var(--brass-l);transform:translateY(-2px);box-shadow:var(--shadow-s)}
+.district-link .ic:first-child{width:17px;height:17px;color:var(--brass-d);flex:0 0 auto}
+.district-link span{flex:1 1 auto}
+.district-link .ic:last-child{width:15px;height:15px;color:var(--soft);flex:0 0 auto}
 .prose{max-width:800px;color:var(--ink-2)}
 .prose h2{margin:38px 0 14px;font-size:clamp(21px,2.3vw,29px);line-height:1.25;color:var(--ink)}
 .prose h3{margin:26px 0 10px;font-size:18.5px;color:var(--ink)}
