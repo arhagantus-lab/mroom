@@ -843,3 +843,17 @@ table.price-table td:last-child{text-align:right;font-weight:600;white-space:now
   .faq__a{padding:0 18px 18px;font-size:15px}
 }
 
+/* ------------------------------------------------- блок сбора отзывов */
+.reviews-cta{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:18px 28px;margin-top:26px;padding:24px 26px;
+  border:1px solid var(--line);border-radius:var(--radius);
+  background:linear-gradient(180deg,var(--white),var(--cream))
+}
+.reviews-cta p{margin:0;max-width:660px;color:var(--muted);line-height:1.65;font-size:16px}
+.reviews-cta .btn{flex:0 0 auto}
+@media (max-width:640px){
+  .reviews-cta{padding:20px}
+  .reviews-cta .btn{width:100%;justify-content:center}
+}
+
