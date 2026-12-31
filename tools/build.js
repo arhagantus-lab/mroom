@@ -28,7 +28,7 @@ const ROOT = path.join(__dirname, '..');
 
 /* Версия изображений — менять при обновлении картинок в assets/img,
    чтобы браузеры не показывали старые версии из кэша. */
-const IMG_V = '20261231zd';
+const IMG_V = '20261231ze';
 const bustImg = (html) =>
   html.replace(/(assets\/img\/[A-Za-z0-9_\-/]+\.(?:jpe?g|png|webp|svg))(?![?\w])/g, (m) => `${m}?v=${IMG_V}`);
 const write = (file, html) => {
