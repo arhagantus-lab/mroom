@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /404.html
+
+Host: https://mrympf.ru
+Clean-param: cat /catalog.html
 
 Sitemap: https://mrympf.ru/sitemap.xml
