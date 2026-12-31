@@ -1621,6 +1621,51 @@ const descBlock = (p) => {
 </section>`;
 };
 
+/* Блок «Рама и подъёмное основание» на страницах кроватей.
+   У «Сильвии» и «Флоренции» есть кроватные рамы и контейнеры — показываем их
+   подходящего размера. У «Бергена» и «Космо» таких позиций фабрика не делает —
+   даём пояснение со ссылками. */
+const BED_BASES = (p) => {
+  if (!/^Кровать/.test(p.title)) return '';
+  const items = PRODUCTS.filter((x) => x.category === 'komplektuyushchie' && x.collection === p.collection);
+  const size = (p.title.match(/(\d{3})\s*[×x]\s*200/) || [])[1] || '';
+  if (!items.length) {
+    return `
+<section class="section section--tight" style="padding-top:0">
+  <div class="wrap">
+    <div class="info-card reveal" style="max-width:820px">
+      ${icon('bed')}
+      <h3>Основание для этой кровати</h3>
+      <p>У коллекции «${collectionOf(p).name}» фабрика «Свобода» не выпускает кроватных рам и контейнеров с подъёмным основанием — кровати этой линии идут без ящика под бельём. Такие комплектующие есть у «Сильвии» и «Флоренции»: если нужна кровать с подъёмным основанием, посмотрите их.</p>
+      <div class="tags" style="margin-top:16px">
+        <a class="tag" href="catalog.html?cat=komplektuyushchie">Рамы и контейнеры кроватей</a>
+        <a class="tag" href="collection-sylvia.html">Коллекция «Сильвия»</a>
+        <a class="tag" href="collection-florence.html">Коллекция «Флоренция»</a>
+      </div>
+    </div>
+  </div>
+</section>`;
+  }
+  const bySize = (arr) => arr.slice().sort((a, b) => (a.title.includes(size) ? 0 : 1) - (b.title.includes(size) ? 0 : 1));
+  const list = [...bySize(items.filter((x) => /Контейнер/i.test(x.title))), ...bySize(items.filter((x) => /Рама/i.test(x.title)))];
+  return `
+<section class="section section--cream">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">К этой кровати</span>
+        <h2 style="margin-top:16px">Рама и подъёмное основание</h2>
+        <p class="lead">Кровать продаётся без основания. Отдельно берут <b>раму кроватную</b> — ламели под матрас, или <b>контейнер с подъёмным основанием</b> — это ящик для белья прямо под матрасом. Подберём под ширину вашей модели${size ? ' ' + size + ' × 200 см' : ''}.</p>
+      </div>
+      <a class="link-more" href="catalog.html?cat=komplektuyushchie">Все комплектующие ${icon('arrow')}</a>
+    </div>
+    <div class="products">
+      ${list.map((x) => productCard(x)).join('\n      ')}
+    </div>
+  </div>
+</section>`;
+};
+
 const productPage = (p) => {
   const c = collectionOf(p);
   const pr = priceOf(p);
@@ -1785,6 +1830,8 @@ const productPage = (p) => {
 </section>
 
 ${descBlock(p)}
+
+${BED_BASES(p)}
 
 ${related.length ? `<section class="section">
   <div class="wrap">
