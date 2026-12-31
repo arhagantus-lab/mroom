@@ -436,6 +436,15 @@ ul{margin:0;padding:0;list-style:none}
   .reviews-marquee .marquee__track{animation-duration:118s}
 }
 
+/* статьи на главной — тоже едут потихоньку */
+.articles-marquee::before{background:linear-gradient(90deg,var(--paper) 0%,rgba(251,248,243,0) 100%)}
+.articles-marquee::after{background:linear-gradient(270deg,var(--paper) 0%,rgba(251,248,243,0) 100%)}
+.articles-marquee .marquee__group .post-card{width:372px;flex:0 0 auto;margin:0}
+.articles-marquee .marquee__track{animation-duration:190s}
+@media (max-width:760px){
+  .articles-marquee .marquee__group .post-card{width:292px}
+}
+
 /* ---------- форма ---------- */
 .form{display:grid;gap:16px}
 .form--row{grid-template-columns:1fr 1fr;gap:16px}

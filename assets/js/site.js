@@ -517,12 +517,15 @@
       var first = groups[0];
       var cards = Array.prototype.slice.call(first.children);
       if (cards.length < 2) return;
-      /* перемешиваем — при каждом заходе порядок свой */
-      for (var i = cards.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var t = cards[i]; cards[i] = cards[j]; cards[j] = t;
+      /* перемешиваем — при каждом заходе порядок свой
+         (кроме лент, где порядок важен: data-marquee-order="keep") */
+      if (m.getAttribute('data-marquee-order') !== 'keep') {
+        for (var i = cards.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = cards[i]; cards[i] = cards[j]; cards[j] = t;
+        }
+        cards.forEach(function (c) { first.appendChild(c); });
       }
-      cards.forEach(function (c) { first.appendChild(c); });
       /* вторая копия — зеркало первой, чтобы петля была бесшовной */
       if (groups[1]) groups[1].innerHTML = first.innerHTML;
       /* постоянная скорость: время круга считаем от длины ленты,
