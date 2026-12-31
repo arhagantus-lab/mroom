@@ -1057,6 +1057,7 @@ const collectionPage = (c) => {
     <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:26px">
       <a class="btn btn--brass" href="#items">Смотреть ${countItems(count)} ${icon('arrow')}</a>
       <a class="btn btn--ghost" href="contacts.html">Записаться в шоурум</a>
+      ${c.pdf ? `<a class="btn btn--ghost" href="${c.pdf.file}" download>${icon('box')}Презентация фабрики (PDF, ${c.pdf.mb})</a>` : ''}
     </div>
   </div>
   <div class="split" style="margin-bottom:56px">
@@ -1323,6 +1324,7 @@ const kupePage = () => {
     <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:26px">
       <a class="btn btn--brass" href="#items">Смотреть ${countItems(items.length)} ${icon('arrow')}</a>
       <a class="btn btn--ghost" href="contacts.html">Записаться на замер</a>
+      ${COLLECTIONS.sylvia.pdf ? `<a class="btn btn--ghost" href="${COLLECTIONS.sylvia.pdf.file}" download>${icon('box')}Презентация «Сильвия» (PDF, ${COLLECTIONS.sylvia.pdf.mb})</a>` : ''}
     </div>
   </div>
   <div class="split" style="margin-bottom:56px">
@@ -1489,6 +1491,7 @@ const ugolPage = () => {
     <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:26px">
       <a class="btn btn--brass" href="#items">Смотреть ${countItems(items.length)} ${icon('arrow')}</a>
       <a class="btn btn--ghost" href="contacts.html">Записаться на замер</a>
+      ${COLLECTIONS.sylvia.pdf ? `<a class="btn btn--ghost" href="${COLLECTIONS.sylvia.pdf.file}" download>${icon('box')}Презентация «Сильвия» (PDF, ${COLLECTIONS.sylvia.pdf.mb})</a>` : ''}
     </div>
   </div>
   <div class="split" style="margin-bottom:56px">

@@ -5,6 +5,7 @@
 const COLLECTIONS = {
   bergen: {
     key: 'bergen',
+    pdf: { file: 'assets/pdf/bergen.pdf', mb: '7,5 МБ' },
     name: 'Берген',
     slug: 'collection-bergen.html',
     style: 'Американский стиль',
@@ -24,6 +25,7 @@ const COLLECTIONS = {
   },
   sylvia: {
     key: 'sylvia',
+    pdf: { file: 'assets/pdf/sylvia.pdf', mb: '23 МБ' },
     name: 'Сильвия',
     slug: 'collection-sylvia.html',
     style: 'Неоклассика',
@@ -43,6 +45,7 @@ const COLLECTIONS = {
   },
   florence: {
     key: 'florence',
+    pdf: { file: 'assets/pdf/florence.pdf', mb: '4,9 МБ' },
     name: 'Флоренция',
     slug: 'collection-florence.html',
     style: 'Итальянская классика',
